@@ -114,6 +114,15 @@ const tools: Tool[] = [
     tags: { en: ["Google", "AI video", "Text to video", "Image to video", "Filmmaking", "Video generation"], ar: ["Google", "فيديو بالذكاء الاصطناعي", "تحويل النص إلى فيديو", "تحويل الصور إلى فيديو", "صناعة الأفلام", "توليد الفيديو"] }
   },
   {
+    id: 13, name: "Free.ai", englishName: "Free.ai — AI Tools Platform",
+    description: {
+      en: "An AI platform that helps you discover and use AI-powered tools and services. Explore the available features and access options on its website; availability may vary by account or plan.",
+      ar: "منصة للذكاء الاصطناعي تساعدك على اكتشاف واستخدام أدوات وخدمات مدعومة بالذكاء الاصطناعي. يمكنك استكشاف المزايا وطرق الاستخدام المتاحة عبر الموقع، وقد يختلف التوفر حسب الحساب أو الخطة."
+    },
+    category: "directory", url: "https://free.ai/onboarding/", mark: "✳", accent: "forever",
+    tags: { en: ["AI tools", "AI platform", "Discovery", "Free.ai"], ar: ["أدوات الذكاء الاصطناعي", "منصة ذكاء اصطناعي", "اكتشاف الأدوات", "Free.ai"] }
+  },
+  {
     id: 12, name: "تعلم Claude Code", englishName: "Claude Code — Interactive Learning Guide",
     description: {
       en: "An interactive Arabic learning platform for Claude Code. Follow structured lessons covering installation and setup, slash commands, memory and CLAUDE.md, project setup, skills, hooks, MCP servers, subagents, advanced features, workflows and plugins. Includes hands-on practice, guided examples and knowledge checks.",
