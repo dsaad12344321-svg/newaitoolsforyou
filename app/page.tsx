@@ -114,6 +114,19 @@ const tools: Tool[] = [
     tags: { en: ["Google", "AI video", "Text to video", "Image to video", "Filmmaking", "Video generation"], ar: ["Google", "فيديو بالذكاء الاصطناعي", "تحويل النص إلى فيديو", "تحويل الصور إلى فيديو", "صناعة الأفلام", "توليد الفيديو"] }
   },
   {
+    id: 12, name: "تعلم Claude Code", englishName: "Claude Code — Interactive Learning Guide",
+    description: {
+      en: "An interactive Arabic learning platform for Claude Code. Follow structured lessons covering installation and setup, slash commands, memory and CLAUDE.md, project setup, skills, hooks, MCP servers, subagents, advanced features, workflows and plugins. Includes hands-on practice, guided examples and knowledge checks.",
+      ar: "منصة تعليمية تفاعلية باللغة العربية لتعلّم Claude Code خطوة بخطوة. تضم دروساً عن التثبيت والإعداد، وأوامر Slash، والذاكرة وملف CLAUDE.md، وتجهيز المشاريع، والمهارات Skills، والخطافات Hooks، وخوادم MCP، والوكلاء الفرعيين، وسير العمل والإضافات. وتتضمن ساحة للتجربة وأمثلة تطبيقية واختبارات قصيرة."
+    },
+    category: "coding", url: "https://claude.nagdy.me/ar/learn/getting-started/",
+    mark: "⌘", accent: "notion",
+    tags: {
+      en: ["Claude Code", "Learning", "Tutorial", "Programming", "CLI", "MCP", "Skills", "Hooks", "AI coding"],
+      ar: ["Claude Code", "تعلم", "شرح", "دروس", "برمجة", "سطر الأوامر", "MCP", "مهارات", "Hooks", "وكلاء الذكاء الاصطناعي"]
+    }
+  },
+  {
     id: 7, name: "Notion", englishName: "Notion — All-in-one Workspace",
     description: {
       en: "An all-in-one workspace for notes, documents, wikis, project management and databases. Notion AI helps write, summarize and search your workspace, while Notion Agent and MCP connect AI tools and agents to your knowledge and workflows. Free plan available; advanced AI features depend on the plan.",
@@ -137,7 +150,7 @@ const copy = {
     library: "THE TOOL LIBRARY", heading: "Find your next favorite tool",
     subheading: "A growing collection of useful tools to help you get more done.",
     result: "results", all: "All tools", research: "Research & Learning", video: "Video & Editing", support: "Customer Support", voice: "Voice & Transcription",
-    directory: "AI Directories", productivity: "Productivity", design: "Design", writing: "Writing",
+    directory: "AI Directories", productivity: "Productivity", design: "Design", writing: "Writing", coding: "Developer Tools & Coding",
     featured: "Featured", visit: "Visit tool",
     emptyTitle: "No matching tools found", emptyText: "Try another search term or choose a different category.",
     showAll: "Show all tools", bannerTitle: "Less searching. More creating.",
@@ -157,7 +170,7 @@ const copy = {
     library: "مكتبة الأدوات", heading: "اكتشف ما يمكنك إنجازه",
     subheading: "مجموعة من الأدوات المفيدة لتبدأ بها رحلتك.",
     result: "نتيجة", all: "كل الأدوات", research: "البحث والتعلّم", video: "الفيديو والمونتاج", support: "خدمة العملاء", voice: "الصوت والتفريغ",
-    directory: "دليل أدوات", productivity: "الإنتاجية", design: "التصميم", writing: "الكتابة",
+    directory: "دليل أدوات", productivity: "الإنتاجية", design: "التصميم", writing: "الكتابة", coding: "البرمجة وأدوات المطورين",
     featured: "مختارة", visit: "زيارة الأداة",
     emptyTitle: "لم نعثر على أدوات مطابقة", emptyText: "جرّب كلمة بحث أخرى أو اختر تصنيفاً مختلفاً.",
     showAll: "عرض كل الأدوات", bannerTitle: "أدوات أكثر. وقت أقل في البحث.",
@@ -168,7 +181,7 @@ const copy = {
   }
 } as const;
 
-const categoryIds = ["all", "research", "video", "support", "voice", "directory", "productivity", "design", "writing"] as const;
+const categoryIds = ["all", "research", "video", "support", "voice", "directory", "productivity", "design", "writing", "coding"] as const;
 
 export default function Home() {
   const [language, setLanguage] = useState<Language>("en");
