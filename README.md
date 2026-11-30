@@ -17,6 +17,7 @@
 - [AI Free Forever](https://aifreeforever.com/)
 - [VoiceStudio](https://voicestudio.sh/)
 - [Muapi](https://muapi.ai/)
+- [تعلم Claude Code](https://claude.nagdy.me/ar/learn/getting-started/)
 
 ## التشغيل محلياً
 
