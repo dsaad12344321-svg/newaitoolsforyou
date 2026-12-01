@@ -136,6 +136,19 @@ const tools: Tool[] = [
     }
   },
   {
+    id: 14, name: "Big-O Visualizer", englishName: "Byte-Sized Algorithms — Big-O Complexity Visualizer",
+    description: {
+      en: "An interactive visual guide to Big-O time complexity. Explore algorithm growth rates and compare how different complexities behave as input size increases.",
+      ar: "أداة تفاعلية لفهم تعقيد الخوارزميات Big-O بصرياً، واستكشاف معدلات نمو الخوارزميات ومقارنة سلوك التعقيدات المختلفة مع زيادة حجم المدخلات."
+    },
+    category: "coding", url: "https://byte-sized-algorithms.vercel.app/#/big-o/1",
+    mark: "O", accent: "notion",
+    tags: {
+      en: ["Big-O", "Algorithms", "Time complexity", "Learning", "Programming"],
+      ar: ["Big-O", "الخوارزميات", "التعقيد الزمني", "تعلم", "برمجة"]
+    }
+  },
+  {
     id: 7, name: "Notion", englishName: "Notion — All-in-one Workspace",
     description: {
       en: "An all-in-one workspace for notes, documents, wikis, project management and databases. Notion AI helps write, summarize and search your workspace, while Notion Agent and MCP connect AI tools and agents to your knowledge and workflows. Free plan available; advanced AI features depend on the plan.",
