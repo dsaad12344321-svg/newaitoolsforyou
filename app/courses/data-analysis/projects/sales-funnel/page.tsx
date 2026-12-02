@@ -49,6 +49,26 @@ export default function SalesFunnelProject() {
         <article className="purple"><small>إجمالي الإيرادات · Total Revenue</small><strong>$87,975.11</strong><em>AOV: $106.51</em></article>
         <article className="amber"><small>متوسط زمن الرحلة · Total Journey</small><strong>24.63 min</strong><em>View → Purchase</em></article>
       </div>
+      <Section title="مصدر المشروع وملفات البيانات" tag="PROJECT RESOURCES">
+        <div className="sa-resources">
+          <article className="sa-resource-card">
+            <div className="sa-resource-icon">▶</div>
+            <div className="sa-resource-copy">
+              <h3>شرح المشروع على YouTube</h3>
+              <p>شاهد الفيديو الأصلي الذي يشرح فكرة المشروع وخطوات تنفيذه.</p>
+              <a href="https://www.youtube.com/watch?v=U-JlXWDqvco" target="_blank" rel="noopener noreferrer">مشاهدة مصدر المشروع <span>↗</span></a>
+            </div>
+          </article>
+          <article className="sa-resource-card">
+            <div className="sa-resource-icon csv">CSV</div>
+            <div className="sa-resource-copy">
+              <h3>ملفات البيانات CSV</h3>
+              <p>افتح مجلد Google Drive للوصول إلى ملف البيانات وتنزيله.</p>
+              <a href="https://drive.google.com/drive/folders/1fBrE4euyfsTJLAQ5CmIVUGQWALlFQfWO" target="_blank" rel="noopener noreferrer">فتح مجلد ملفات CSV <span>↗</span></a>
+            </div>
+          </article>
+        </div>
+      </Section>
       <Section title="1. الجدول الرئيسي للبيانات" tag="Original Data Sample · Top 5 Rows"><Table headers={["event_id","user_id","event_type","event_date","product_id","amount","traffic_source"]} rows={sample} /></Section>
       <div className="sa-two">
         <Section title="2. مراحل قمع المبيعات" tag="Unique Users Count">
