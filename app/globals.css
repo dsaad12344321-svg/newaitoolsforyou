@@ -173,3 +173,15 @@ html[lang="en"] .footer-brand{direction:ltr}
 .sa-course-card>span{color:#38bdf8;font:11px 'Courier New',monospace}.sa-course-card h2{font-size:23px;margin:10px 0}.sa-course-card p{color:#94a3b8;font-size:13px;line-height:1.9}.sa-course-card b{display:inline-block;color:#38bdf8;margin-top:10px;font-size:13px}
 @media(max-width:900px){.sa-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.sa-two{grid-template-columns:1fr}.sa-insights{grid-template-columns:1fr}}
 @media(max-width:560px){.sa-page{padding:18px 12px 35px}.sa-header{padding:20px}.sa-kpis{grid-template-columns:1fr 1fr;gap:9px}.sa-kpis article{padding:14px}.sa-kpis small{font-size:10px}.sa-section{padding:14px}.sa-section-head h2{font-size:14px}.sa-funnel-row{grid-template-columns:65px minmax(55px,1fr) 48px 39px;gap:6px;font-size:10px}.sa-breadcrumb{font-size:10px}}
+
+
+.sa-resources{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.sa-resource-card{display:flex;align-items:flex-start;gap:15px;padding:18px;background:#0f172a;border:1px solid #334155;border-radius:11px}
+.sa-resource-icon{width:44px;height:44px;flex:0 0 44px;display:grid;place-items:center;border-radius:12px;background:#ef444422;color:#f87171;font:700 20px Arial,sans-serif}
+.sa-resource-icon.csv{background:#10b98122;color:#6ee7b7;font-size:12px}
+.sa-resource-copy{min-width:0}
+.sa-resource-copy h3{font-size:14px;margin:0 0 5px;color:#f8fafc}
+.sa-resource-copy p{font-size:12px;line-height:1.8;color:#94a3b8;margin:0 0 11px}
+.sa-resource-copy a{display:inline-flex;align-items:center;gap:7px;color:#38bdf8;font-size:12px;font-weight:700}
+.sa-resource-copy a:hover{color:#7dd3fc}
+@media(max-width:650px){.sa-resources{grid-template-columns:1fr}}
