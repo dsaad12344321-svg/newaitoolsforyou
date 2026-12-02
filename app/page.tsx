@@ -162,7 +162,7 @@ const tools: Tool[] = [
 
 const copy = {
   en: {
-    navTools: "Explore tools", navAbout: "About",
+    navTools: "Explore tools", navCourses: "Courses", navAbout: "About",
     status: "Curated tools, updated regularly",
     eyebrow: "YOUR GATEWAY TO ARTIFICIAL INTELLIGENCE",
     titleFirst: "The right tool", titleSecond: "starts right here.",
@@ -182,7 +182,7 @@ const copy = {
     clear: "Clear search", categoriesLabel: "Filter by category"
   },
   ar: {
-    navTools: "استكشف الأدوات", navAbout: "عن الدليل",
+    navTools: "استكشف الأدوات", navCourses: "الدورات", navAbout: "عن الدليل",
     status: "أدوات مختارة تتجدد باستمرار",
     eyebrow: "بوابتك إلى عالم الذكاء الاصطناعي",
     titleFirst: "الأداة المناسبة", titleSecond: "تبدأ من هنا.",
@@ -241,7 +241,7 @@ export default function Home() {
           <span className="brand-mark">✳</span><span>AI Tools <b>Hub</b></span>
         </a>
         <nav className="top-links" aria-label="Main navigation">
-          <a href="#tools">{t.navTools}</a><a href="#about">{t.navAbout}</a>
+          <a href="#tools">{t.navTools}</a><a href="/courses">{t.navCourses}</a><a href="#about">{t.navAbout}</a>
         </nav>
         <div className="header-actions">
           <span className="top-note"><i />{t.status}</span>
