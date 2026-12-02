@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import type { ReactNode } from "react";
 
 const funnel = [
   ["Views", 5000, 100, "#38bdf8"],
@@ -30,10 +31,10 @@ const journey = [
   ["1026","2026-01-21 04:09:34","2026-01-21 04:13:34","2026-01-21 04:21:34"],
 ] as const;
 
-function Table({ headers, rows }: { headers: string[]; rows: (string | number)[][] }) {
+function Table({ headers, rows }: { headers: string[]; rows: readonly (readonly (string | number)[])[] }) {
   return <div className="sa-table-wrap"><table className="sa-table"><thead><tr>{headers.map(h => <th key={h}>{h}</th>)}</tr></thead><tbody>{rows.map((row,i)=><tr key={i}>{row.map((v,j)=><td key={j}>{v}</td>)}</tr>)}</tbody></table></div>;
 }
-function Section({ title, tag, children }: { title: string; tag: string; children: React.ReactNode }) {
+function Section({ title, tag, children }: { title: string; tag: string; children: ReactNode }) {
   return <section className="sa-section"><div className="sa-section-head"><h2>{title}</h2><span>{tag}</span></div>{children}</section>;
 }
 
