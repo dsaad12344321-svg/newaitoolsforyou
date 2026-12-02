@@ -185,3 +185,13 @@ html[lang="en"] .footer-brand{direction:ltr}
 .sa-resource-copy a{display:inline-flex;align-items:center;gap:7px;color:#38bdf8;font-size:12px;font-weight:700}
 .sa-resource-copy a:hover{color:#7dd3fc}
 @media(max-width:650px){.sa-resources{grid-template-columns:1fr}}
+
+
+.sa-course-resource{margin:24px 0}
+.sa-pdf-description{color:#94a3b8;font-size:13px;line-height:1.8;margin:0 0 14px}
+.sa-pdf-frame{width:100%;height:min(78vh,900px);min-height:520px;overflow:hidden;border:1px solid #334155;border-radius:12px;background:#0b1220}
+.sa-pdf-frame iframe{display:block;width:100%;height:100%;border:0;background:#fff}
+.sa-pdf-actions{display:flex;gap:18px;flex-wrap:wrap;margin-top:13px}
+.sa-pdf-actions a{color:#38bdf8;font-size:13px;font-weight:700}
+.sa-pdf-actions a:hover{color:#7dd3fc}
+@media(max-width:640px){.sa-pdf-frame{height:70vh;min-height:420px}}
