@@ -171,7 +171,7 @@ const copy = {
     selected: "curated tools", meta: "Discover. Try. Create.",
     library: "THE TOOL LIBRARY", heading: "Find your next favorite tool",
     subheading: "A growing collection of useful tools to help you get more done.",
-    result: "results", all: "All tools", research: "Research & Learning", video: "Video & Editing", support: "Customer Support", voice: "Voice & Transcription",
+    result: "results", all: "All tools", research: "Research & Learning", utilities: "Utilities", video: "Video & Editing", support: "Customer Support", voice: "Voice & Transcription",
     directory: "AI Directories", productivity: "Productivity", design: "Design", writing: "Writing", coding: "Developer Tools & Coding",
     featured: "Featured", visit: "Visit tool",
     emptyTitle: "No matching tools found", emptyText: "Try another search term or choose a different category.",
@@ -191,7 +191,7 @@ const copy = {
     selected: "أدوات مختارة", meta: "اكتشف، جرّب، أنجز",
     library: "مكتبة الأدوات", heading: "اكتشف ما يمكنك إنجازه",
     subheading: "مجموعة من الأدوات المفيدة لتبدأ بها رحلتك.",
-    result: "نتيجة", all: "كل الأدوات", research: "البحث والتعلّم", video: "الفيديو والمونتاج", support: "خدمة العملاء", voice: "الصوت والتفريغ",
+    result: "نتيجة", all: "كل الأدوات", research: "البحث والتعلّم", utilities: "أدوات مساعدة", video: "الفيديو والمونتاج", support: "خدمة العملاء", voice: "الصوت والتفريغ",
     directory: "دليل أدوات", productivity: "الإنتاجية", design: "التصميم", writing: "الكتابة", coding: "البرمجة وأدوات المطورين",
     featured: "مختارة", visit: "زيارة الأداة",
     emptyTitle: "لم نعثر على أدوات مطابقة", emptyText: "جرّب كلمة بحث أخرى أو اختر تصنيفاً مختلفاً.",
@@ -203,7 +203,7 @@ const copy = {
   }
 } as const;
 
-const categoryIds = ["all", "research", "video", "support", "voice", "directory", "productivity", "design", "writing", "coding"] as const;
+const categoryIds = ["all", "research", "utilities", "video", "support", "voice", "directory", "productivity", "design", "writing", "coding"] as const;
 
 export default function Home() {
   const [language, setLanguage] = useState<Language>("en");
