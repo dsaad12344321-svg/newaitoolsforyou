@@ -149,6 +149,15 @@ const tools: Tool[] = [
     }
   },
   {
+    id: 15, name: "JellyKit", englishName: "JellyKit — 500+ Free Browser Tools",
+    description: {
+      en: "A browser-based toolbox with 500+ tools across 12 categories, including image and PDF editing, data conversion, developer utilities, design, files, security, and business tools. JellyKit says its tools process files locally in your browser without uploads, sign-up, or watermarks.",
+      ar: "مجموعة تضم أكثر من 500 أداة مجانية تعمل من المتصفح ضمن 12 تصنيفاً، منها تحرير الصور وملفات PDF وتحويل البيانات وأدوات المطورين والتصميم والملفات والأمان والأعمال. يوضح الموقع أن معالجة الملفات تتم محلياً داخل المتصفح دون رفعها إلى خوادمه أو الحاجة إلى حساب."
+    },
+    category: "utilities", url: "https://jellykit.dev/", mark: "J", accent: "notebook",
+    tags: { en: ["Free tools", "Browser-based", "No upload", "PDF", "Image tools", "Developer tools", "Utilities"], ar: ["أدوات مجانية", "من المتصفح", "دون رفع الملفات", "PDF", "تحرير الصور", "أدوات المطورين", "أدوات مساعدة"] }, featured: true
+  },
+  {
     id: 7, name: "Notion", englishName: "Notion — All-in-one Workspace",
     description: {
       en: "An all-in-one workspace for notes, documents, wikis, project management and databases. Notion AI helps write, summarize and search your workspace, while Notion Agent and MCP connect AI tools and agents to your knowledge and workflows. Free plan available; advanced AI features depend on the plan.",
