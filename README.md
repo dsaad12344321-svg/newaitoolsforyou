@@ -13,7 +13,7 @@
 
 ## الأدوات المضافة
 
-- [NotebookLM](https://notebook.google.com/)
+- [JellyKit](https://jellykit.dev/) — أكثر من 500 أداة مجانية تعمل محلياً داخل المتصفح.\n- [NotebookLM](https://notebook.google.com/)
 - [AI Free Forever](https://aifreeforever.com/)
 - [VoiceStudio](https://voicestudio.sh/)
 - [Muapi](https://muapi.ai/)
