@@ -158,6 +158,16 @@ const tools: Tool[] = [
     tags: { en: ["Gardening", "Plant care", "Interactive learning", "3D", "Step-by-step guides", "Lavender", "Orchids"], ar: ["الزراعة", "العناية بالنباتات", "تعلم تفاعلي", "ثلاثي الأبعاد", "دليل خطوة بخطوة", "لافندر", "أوركيد"] }
   },
   {
+    id: 17, name: "OpenHiggsfield", englishName: "OpenHiggsfield — AI Image & Video Studio",
+    description: {
+      en: "A browser-based creative studio that brings image and video generation into one prompt composer, with a catalog of models, model-specific controls, media references, and a gallery for finished runs. The studio is free to use, but generation requires your own Higgsfield API key and usage is billed by the API provider. The linked public repository does not show a license file, so reuse and redistribution terms should be checked before forking or republishing.",
+      ar: "استوديو إبداعي يعمل من المتصفح ويجمع توليد الصور والفيديو في واجهة واحدة، مع نماذج متعددة وإعدادات خاصة بكل نموذج وإمكانية إضافة صور وفيديوهات مرجعية ومعرض لحفظ النتائج. استخدام الاستوديو نفسه مجاني، لكن التوليد يتطلب مفتاح Higgsfield API خاصاً بك وتُحسب تكلفته وفق استخدام واجهة API. لا يظهر في المستودع ملف ترخيص واضح، لذلك ينبغي مراجعة حقوق الاستخدام وإعادة النشر قبل عمل Fork أو إعادة توزيع المشروع."
+    },
+    category: "design", url: "https://www.openhiggsfield.ai/", sourceUrl: "https://github.com/wide-trace/open-higgsfield",
+    mark: "H", accent: "notebook",
+    tags: { en: ["AI image generation", "AI video generation", "Creative studio", "Higgsfield API", "Model catalog", "Gallery", "Bring your own API key"], ar: ["توليد الصور بالذكاء الاصطناعي", "توليد الفيديو", "استوديو إبداعي", "Higgsfield API", "نماذج متعددة", "معرض النتائج", "استخدام مفتاح API الخاص"] }
+  },
+  {
     id: 15, name: "JellyKit", englishName: "JellyKit — 500+ Free Browser Tools",
     description: {
       en: "A browser-based toolbox with 500+ tools across 12 categories, including image and PDF editing, data conversion, developer utilities, design, files, security, and business tools. JellyKit says its tools process files locally in your browser without uploads, sign-up, or watermarks.",
