@@ -158,6 +158,16 @@ const tools: Tool[] = [
     tags: { en: ["Gardening", "Plant care", "Interactive learning", "3D", "Step-by-step guides", "Lavender", "Orchids"], ar: ["الزراعة", "العناية بالنباتات", "تعلم تفاعلي", "ثلاثي الأبعاد", "دليل خطوة بخطوة", "لافندر", "أوركيد"] }
   },
   {
+    id: 18, name: "OpenSEO", englishName: "OpenSEO — Open-source SEO & AI Agent Toolkit",
+    description: {
+      en: "An open-source SEO platform and AI-agent toolkit for keyword research, rank tracking, competitor insights, backlink analysis, site audits, and AI visibility. It offers a hosted web app, an MCP server, and reusable agent skills. SEO data requires a DataForSEO API key and is pay-as-you-go; the hosted service has a free entry option and an optional $10/month subscription.",
+      ar: "منصة مفتوحة المصدر لتحسين محركات البحث، تجمع البحث عن الكلمات المفتاحية وتتبع ترتيب المواقع وتحليل المنافسين والروابط الخلفية وفحص المواقع وقياس الظهور في إجابات الذكاء الاصطناعي. توفر واجهة ويب وخادم MCP ومهارات جاهزة لوكلاء الذكاء الاصطناعي. الحصول على بيانات SEO يتطلب مفتاح DataForSEO وتُحسب تكلفته حسب الاستخدام؛ كما تتوفر نسخة مستضافة بخيار مجاني واشتراك اختياري بقيمة 10 دولارات شهرياً."
+    },
+    category: "seo", url: "https://openseo.so/", sourceUrl: "https://github.com/every-app/open-seo",
+    openSource: true, mark: "O", accent: "notebook",
+    tags: { en: ["SEO", "Keyword research", "Rank tracking", "Competitor analysis", "Backlinks", "Site audit", "AI visibility", "MCP", "AI agents", "Open source"], ar: ["تحسين محركات البحث", "بحث الكلمات المفتاحية", "تتبع الترتيب", "تحليل المنافسين", "الروابط الخلفية", "فحص المواقع", "الظهور في الذكاء الاصطناعي", "MCP", "وكلاء الذكاء الاصطناعي", "مفتوح المصدر"] }
+  },
+  {
     id: 17, name: "OpenHiggsfield", englishName: "OpenHiggsfield — AI Image & Video Studio",
     description: {
       en: "A browser-based creative studio that brings image and video generation into one prompt composer, with a catalog of models, model-specific controls, media references, and a gallery for finished runs. The studio is free to use, but generation requires your own Higgsfield API key and usage is billed by the API provider. The linked public repository does not show a license file, so reuse and redistribution terms should be checked before forking or republishing.",
@@ -199,7 +209,7 @@ const copy = {
     selected: "curated tools", meta: "Discover. Try. Create.",
     library: "THE TOOL LIBRARY", heading: "Find your next favorite tool",
     subheading: "A growing collection of useful tools to help you get more done.",
-    result: "results", all: "All tools", research: "Research & Learning", utilities: "Utilities", video: "Video & Editing", support: "Customer Support", voice: "Voice & Transcription",
+    result: "results", all: "All tools", research: "Research & Learning", utilities: "Utilities", seo: "SEO & Marketing", video: "Video & Editing", support: "Customer Support", voice: "Voice & Transcription",
     directory: "AI Directories", productivity: "Productivity", design: "Design", writing: "Writing", coding: "Developer Tools & Coding",
     featured: "Featured", visit: "Visit tool",
     emptyTitle: "No matching tools found", emptyText: "Try another search term or choose a different category.",
@@ -219,7 +229,7 @@ const copy = {
     selected: "أدوات مختارة", meta: "اكتشف، جرّب، أنجز",
     library: "مكتبة الأدوات", heading: "اكتشف ما يمكنك إنجازه",
     subheading: "مجموعة من الأدوات المفيدة لتبدأ بها رحلتك.",
-    result: "نتيجة", all: "كل الأدوات", research: "البحث والتعلّم", utilities: "أدوات مساعدة", video: "الفيديو والمونتاج", support: "خدمة العملاء", voice: "الصوت والتفريغ",
+    result: "نتيجة", all: "كل الأدوات", research: "البحث والتعلّم", utilities: "أدوات مساعدة", seo: "تحسين محركات البحث", video: "الفيديو والمونتاج", support: "خدمة العملاء", voice: "الصوت والتفريغ",
     directory: "دليل أدوات", productivity: "الإنتاجية", design: "التصميم", writing: "الكتابة", coding: "البرمجة وأدوات المطورين",
     featured: "مختارة", visit: "زيارة الأداة",
     emptyTitle: "لم نعثر على أدوات مطابقة", emptyText: "جرّب كلمة بحث أخرى أو اختر تصنيفاً مختلفاً.",
@@ -231,7 +241,7 @@ const copy = {
   }
 } as const;
 
-const categoryIds = ["all", "research", "utilities", "video", "support", "voice", "directory", "productivity", "design", "writing", "coding"] as const;
+const categoryIds = ["all", "research", "utilities", "seo", "video", "support", "voice", "directory", "productivity", "design", "writing", "coding"] as const;
 
 export default function Home() {
   const [language, setLanguage] = useState<Language>("en");
