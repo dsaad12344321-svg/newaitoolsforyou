@@ -19,6 +19,8 @@
 - [Muapi](https://muapi.ai/)
 - [تعلم Claude Code](https://claude.nagdy.me/ar/learn/getting-started/)
 
+- [OpenSEO](https://openseo.so/) — منصة SEO مفتوحة المصدر للبحث عن الكلمات المفتاحية وتتبع الترتيب وتحليل المنافسين، مع MCP لوكلاء الذكاء الاصطناعي؛ بيانات SEO تتطلب DataForSEO API مدفوعاً حسب الاستخدام.
+
 ## التشغيل محلياً
 
 يتطلب Node.js 20 أو إصداراً أحدث.
