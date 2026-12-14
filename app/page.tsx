@@ -149,6 +149,15 @@ const tools: Tool[] = [
     }
   },
   {
+    id: 16, name: "Potting Bench", englishName: "Potting Bench — Interactive 3D Gardening Guides",
+    description: {
+      en: "An interactive 3D potting-bench experience with step-by-step guides for six plants that can be tricky to grow: tomatoes, strawberry crowns, avocado from a pit, orchids, succulent cuttings, and lavender. Learn each planting task through clear, visual instructions.",
+      ar: "تجربة تفاعلية ثلاثية الأبعاد لتعلّم زراعة 6 نباتات قد تكون زراعتها صعبة، من خلال خطوات مرئية على طاولة زراعة افتراضية. تشمل الطماطم والفراولة والأفوكادو من البذرة والأوركيد والعُقل العصارية واللافندر."
+    },
+    category: "research", url: "https://potting-bench.vercel.app/#/lavender/2", mark: "🌱", accent: "notebook",
+    tags: { en: ["Gardening", "Plant care", "Interactive learning", "3D", "Step-by-step guides", "Lavender", "Orchids"], ar: ["الزراعة", "العناية بالنباتات", "تعلم تفاعلي", "ثلاثي الأبعاد", "دليل خطوة بخطوة", "لافندر", "أوركيد"] }
+  },
+  {
     id: 15, name: "JellyKit", englishName: "JellyKit — 500+ Free Browser Tools",
     description: {
       en: "A browser-based toolbox with 500+ tools across 12 categories, including image and PDF editing, data conversion, developer utilities, design, files, security, and business tools. JellyKit says its tools process files locally in your browser without uploads, sign-up, or watermarks.",
