@@ -205,6 +205,34 @@ const tools: Tool[] = [
     mark: "N", accent: "notion",
     tags: { en: ["Productivity", "Notes", "Project management", "Databases", "Notion AI", "MCP", "AI agents"], ar: ["الإنتاجية", "ملاحظات", "إدارة المشاريع", "قواعد البيانات", "Notion AI", "MCP", "وكلاء الذكاء الاصطناعي"] }
   },
+
+  {
+    id: 20, name: "Fotor", englishName: "Fotor — AI Photo Editor & Design Tools",
+    description: {
+      en: "An online photo editor and design toolkit with AI-powered image enhancement, background and object removal, generative image editing, image expansion, filters, retouching, and design assets. Basic photo editing is available for free, while some AI features and premium assets may require credits or a paid plan.",
+      ar: "محرر صور وأدوات تصميم تعمل عبر الإنترنت، وتضم تحسين الصور بالذكاء الاصطناعي وإزالة الخلفية والعناصر وتعديل الصور بالأوامر النصية وتوسيع الصور والفلاتر ومعالجة الصور الشخصية وعناصر التصميم. تتوفر أدوات تحرير مجانية، بينما قد تتطلب بعض مزايا الذكاء الاصطناعي والعناصر المتقدمة رصيداً أو اشتراكاً مدفوعاً."
+    },
+    category: "design", url: "https://www.fotor.com/", mark: "F", accent: "notebook",
+    tags: { en: ["Photo editor", "AI photo editing", "Background remover", "Object remover", "Image enhancer", "AI image generation", "Graphic design"], ar: ["تحرير الصور", "تعديل الصور بالذكاء الاصطناعي", "إزالة الخلفية", "إزالة العناصر", "تحسين الصور", "توليد الصور", "التصميم"] }
+  },
+  {
+    id: 21, name: "Clipchamp", englishName: "Microsoft Clipchamp — Online Video Editor",
+    description: {
+      en: "Microsoft's browser-based video editor for combining clips, images, audio, titles, effects, and stock media. The free personal plan supports unlimited watermark-free exports up to 1080p and includes tools such as trimming, cropping, recording, AI subtitles, voiceovers, and silence removal. Premium assets, brand kit, and 4K exports require an eligible Microsoft 365 plan.",
+      ar: "محرر فيديو من Microsoft يعمل عبر المتصفح، يتيح دمج المقاطع والصور والصوت والعناوين والمؤثرات والوسائط الجاهزة. تدعم الخطة الشخصية المجانية تصدير فيديوهات غير محدودة دون علامة مائية بدقة تصل إلى 1080p، وتشمل القص والتعديل والتسجيل والترجمة النصية والتعليق الصوتي وإزالة الصمت بالذكاء الاصطناعي. أما العناصر المميزة وحزمة الهوية البصرية وتصدير 4K فتتطلب خطة Microsoft 365 مؤهلة."
+    },
+    category: "video", url: "https://clipchamp.com/en/", mark: "▶", accent: "opencut",
+    tags: { en: ["Video editing", "Microsoft", "Free video editor", "AI subtitles", "Voiceover", "Screen recording", "1080p export"], ar: ["تحرير الفيديو", "Microsoft", "محرر فيديو مجاني", "ترجمة تلقائية", "تعليق صوتي", "تسجيل الشاشة", "تصدير 1080p"] }
+  },
+  {
+    id: 22, name: "MiniMax", englishName: "MiniMax — Multimodal AI Models & Tools",
+    description: {
+      en: "A multimodal AI company and platform offering models and products for text, image, video, speech, and music generation. Its ecosystem includes Hailuo AI video creation, MiniMax Audio, AI agents, and a developer API for integrating models into applications. Availability, free credits, and usage-based API pricing vary by product and region.",
+      ar: "شركة ومنصة للذكاء الاصطناعي متعدد الوسائط، تقدم نماذج وأدوات لمعالجة النصوص وإنشاء الصور والفيديو والصوت والموسيقى. تشمل منظومتها Hailuo لإنشاء الفيديو وMiniMax Audio والوكلاء الذكيين وواجهة API للمطورين لدمج النماذج في التطبيقات. يختلف توفر الخدمات والأرصدة المجانية وتسعير API حسب المنتج والمنطقة."
+    },
+    category: "video", url: "https://www.minimax.io/", mark: "M", accent: "forever",
+    tags: { en: ["Multimodal AI", "AI video", "Hailuo", "Text to speech", "Voice generation", "AI music", "Image generation", "AI models", "Developer API"], ar: ["ذكاء اصطناعي متعدد الوسائط", "إنشاء الفيديو", "Hailuo", "تحويل النص إلى كلام", "توليد الصوت", "إنشاء الموسيقى", "توليد الصور", "نماذج الذكاء الاصطناعي", "واجهة API للمطورين"] }
+  },
 ];
 
 const copy = {
