@@ -158,6 +158,15 @@ const tools: Tool[] = [
     tags: { en: ["Gardening", "Plant care", "Interactive learning", "3D", "Step-by-step guides", "Lavender", "Orchids"], ar: ["الزراعة", "العناية بالنباتات", "تعلم تفاعلي", "ثلاثي الأبعاد", "دليل خطوة بخطوة", "لافندر", "أوركيد"] }
   },
   {
+    id: 19, name: "Forefront AI", englishName: "Forefront — Open-source AI Model Platform",
+    description: {
+      en: "A developer platform for working with open-source language models: fine-tune models on your datasets, evaluate performance, test in a Playground, and deploy inference through an API. It also supports importing models from Hugging Face and exporting fine-tuned weights for hosting elsewhere. The pricing page lists a free plan with $20 in credits; inference and fine-tuning are usage-priced, so check current rates before running jobs. Forefront's separate chat experience is available at chat.forefront.ai.",
+      ar: "منصة للمطورين للعمل مع نماذج اللغة مفتوحة المصدر: تخصيص النماذج ببياناتك، وتقييم الأداء، وتجربتها في Playground، ثم تشغيلها عبر API. تدعم أيضاً استيراد النماذج من Hugging Face وتصدير النماذج التي تم تخصيصها لاستضافتها في مكان آخر. تعرض صفحة الأسعار خطة مجانية تتضمن رصيداً بقيمة 20 دولاراً، بينما تُحاسب عمليات التشغيل والتخصيص حسب الاستخدام؛ لذا تحقق من الأسعار الحالية قبل بدء المهام. وتتوفر تجربة الدردشة المنفصلة عبر chat.forefront.ai."
+    },
+    category: "coding", url: "https://forefront.ai/", mark: "F", accent: "notebook",
+    tags: { en: ["Open-source models", "Fine-tuning", "Model evaluation", "Inference API", "Hugging Face", "Developer tools", "AI infrastructure"], ar: ["نماذج مفتوحة المصدر", "تخصيص النماذج", "تقييم النماذج", "واجهة API", "Hugging Face", "أدوات المطورين", "بنية الذكاء الاصطناعي"] }
+  },
+  {
     id: 18, name: "OpenSEO", englishName: "OpenSEO — Open-source SEO & AI Agent Toolkit",
     description: {
       en: "An open-source SEO platform and AI-agent toolkit for keyword research, rank tracking, competitor insights, backlink analysis, site audits, and AI visibility. It offers a hosted web app, an MCP server, and reusable agent skills. SEO data requires a DataForSEO API key and is pay-as-you-go; the hosted service has a free entry option and an optional $10/month subscription.",
