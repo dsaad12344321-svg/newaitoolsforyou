@@ -243,6 +243,17 @@ const tools: Tool[] = [
     category: "coding", url: "https://github.com/Niko1221/Strata", sourceUrl: "https://github.com/Niko1221/Strata",
     openSource: true, mark: "S", accent: "notion",
     tags: { en: ["Local AI", "Open source", "MIT license", "LLM inference", "Self-hosted", "Desktop app", "GPU acceleration", "OpenAI-compatible API", "Anthropic-compatible API", "Coding agents"], ar: ["ذكاء اصطناعي محلي", "مفتوح المصدر", "ترخيص MIT", "تشغيل نماذج اللغة", "استضافة محلية", "تطبيق كمبيوتر", "تسريع GPU", "واجهة متوافقة مع OpenAI", "واجهة متوافقة مع Anthropic", "وكلاء البرمجة"] }
+  },,
+
+  {
+    id: 24, name: "Sculta", englishName: "Sculta — AI-Agent 3D Modeling Engine",
+    description: {
+      en: "A compact, open-source, pure-Rust 3D modeling engine built for AI-agent workflows. It provides a declarative modeling language, a CLI, WebAssembly package, and MCP server for creating and editing meshes, running boolean operations, rendering previews, and exporting formats such as GLB, STL, OBJ, 3MF, and STEP. It is a headless modeling engine rather than a full desktop 3D editor.",
+      ar: "محرك نمذجة ثلاثية الأبعاد مفتوح المصدر ومكتوب بلغة Rust، مصمم للعمل مع وكلاء الذكاء الاصطناعي. يوفر لغة وصفية لبناء المجسمات، وأدوات CLI وحزمة WebAssembly وخادم MCP لإنشاء المجسمات وتعديلها وتنفيذ العمليات الهندسية وعرض معاينات وتصدير ملفات مثل GLB وSTL وOBJ و3MF وSTEP. وهو محرك نمذجة يعمل دون واجهة تحرير مكتبية كاملة."
+    },
+    category: "design", url: "https://github.com/wrong-nebula/sculta", sourceUrl: "https://github.com/wrong-nebula/sculta",
+    openSource: true, mark: "S", accent: "notion",
+    tags: { en: ["3D modeling", "AI agents", "CAD", "Open source", "Rust", "MCP server", "CLI", "WebAssembly", "3D printing", "GPL-3.0-or-later"], ar: ["نمذجة ثلاثية الأبعاد", "وكلاء الذكاء الاصطناعي", "CAD", "مفتوح المصدر", "Rust", "خادم MCP", "سطر الأوامر", "WebAssembly", "الطباعة ثلاثية الأبعاد", "GPL-3.0-or-later"] }
   },
 ];
 
