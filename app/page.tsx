@@ -254,6 +254,17 @@ const tools: Tool[] = [
     category: "design", url: "https://github.com/wrong-nebula/sculta", sourceUrl: "https://github.com/wrong-nebula/sculta",
     openSource: true, mark: "S", accent: "notion",
     tags: { en: ["3D modeling", "AI agents", "CAD", "Open source", "Rust", "MCP server", "CLI", "WebAssembly", "3D printing", "GPL-3.0-or-later"], ar: ["نمذجة ثلاثية الأبعاد", "وكلاء الذكاء الاصطناعي", "CAD", "مفتوح المصدر", "Rust", "خادم MCP", "سطر الأوامر", "WebAssembly", "الطباعة ثلاثية الأبعاد", "GPL-3.0-or-later"] }
+  },,
+
+  {
+    id: 25, name: "Ultimate Web Scraper", englishName: "Ultimate Web Scraper — No-code Website Data Extractor",
+    description: {
+      en: "A no-code browser extension for extracting website data into structured tables. Select one product, listing, search result or table row and it can collect similar items, handle pagination and infinite scroll, extract page content, images, emails and social links, and export results. Works in Chrome, Edge and Brave. Local scraping is free; some exports, advanced features and cloud scheduling require a paid plan.",
+      ar: "إضافة متصفح لاستخراج بيانات المواقع دون كتابة أكواد، وتحويلها إلى جداول منظمة. يمكنك تحديد منتج أو إعلان أو نتيجة بحث واحدة لتجمع العناصر المشابهة، مع دعم التنقل بين الصفحات والتمرير اللانهائي، واستخراج محتوى الصفحات والصور والبريد الإلكتروني وروابط التواصل الاجتماعي. تعمل على Chrome وEdge وBrave. الاستخدام المحلي الأساسي مجاني، بينما تتطلب بعض خيارات التصدير والمزايا المتقدمة والتشغيل السحابي خطة مدفوعة."
+    },
+    category: "research", url: "https://ultimatewebscraper.com/", sourceUrl: "https://ultimatewebscraper.com/chrome-extension",
+    mark: "U", accent: "notion",
+    tags: { en: ["Web scraping", "Data extraction", "No-code", "Chrome extension", "Product research", "Lead generation", "CSV", "Google Sheets", "Pagination", "Free local use"], ar: ["استخراج بيانات المواقع", "جمع البيانات", "بدون برمجة", "إضافة Chrome", "بحث المنتجات", "توليد العملاء المحتملين", "CSV", "Google Sheets", "تصفح الصفحات", "استخدام محلي مجاني"] }
   },
 ];
 
