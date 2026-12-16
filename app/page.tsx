@@ -233,6 +233,17 @@ const tools: Tool[] = [
     category: "video", url: "https://www.minimax.io/", mark: "M", accent: "forever",
     tags: { en: ["Multimodal AI", "AI video", "Hailuo", "Text to speech", "Voice generation", "AI music", "Image generation", "AI models", "Developer API"], ar: ["ذكاء اصطناعي متعدد الوسائط", "إنشاء الفيديو", "Hailuo", "تحويل النص إلى كلام", "توليد الصوت", "إنشاء الموسيقى", "توليد الصور", "نماذج الذكاء الاصطناعي", "واجهة API للمطورين"] }
   },
+
+  {
+    id: 23, name: "Strata", englishName: "Strata — Local AI Inference Engine",
+    description: {
+      en: "A free, open-source desktop and terminal app for running large AI models locally on your own computer, without needing a cloud account. Its inference engine supports a range of NVIDIA, AMD, Intel, and Apple hardware, and exposes OpenAI- and Anthropic-compatible APIs so you can connect coding assistants and other AI tools. Model performance and the models you can run depend on your GPU, memory, and system configuration; individual model licenses may differ.",
+      ar: "تطبيق مجاني ومفتوح المصدر للكمبيوتر وسطر الأوامر لتشغيل نماذج ذكاء اصطناعي كبيرة محلياً على جهازك دون الحاجة إلى حساب سحابي. يدعم محرك التشغيل مجموعة من معالجات الرسوميات من NVIDIA وAMD وIntel وأجهزة Apple، ويوفر واجهات متوافقة مع OpenAI وAnthropic لربط مساعدات البرمجة وأدوات الذكاء الاصطناعي الأخرى. يعتمد أداء النماذج وإمكانية تشغيلها على كرت الشاشة والذاكرة ومواصفات الجهاز، وقد تختلف تراخيص النماذج نفسها."
+    },
+    category: "coding", url: "https://github.com/Niko1221/Strata", sourceUrl: "https://github.com/Niko1221/Strata",
+    openSource: true, mark: "S", accent: "notion",
+    tags: { en: ["Local AI", "Open source", "MIT license", "LLM inference", "Self-hosted", "Desktop app", "GPU acceleration", "OpenAI-compatible API", "Anthropic-compatible API", "Coding agents"], ar: ["ذكاء اصطناعي محلي", "مفتوح المصدر", "ترخيص MIT", "تشغيل نماذج اللغة", "استضافة محلية", "تطبيق كمبيوتر", "تسريع GPU", "واجهة متوافقة مع OpenAI", "واجهة متوافقة مع Anthropic", "وكلاء البرمجة"] }
+  },
 ];
 
 const copy = {
