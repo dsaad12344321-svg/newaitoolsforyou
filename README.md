@@ -27,6 +27,8 @@
 - [Clipchamp](https://clipchamp.com/en/) — محرر فيديو من Microsoft، مع تصدير مجاني دون علامة مائية حتى 1080p.
 - [MiniMax](https://www.minimax.io/) — منصة نماذج متعددة الوسائط لإنشاء الفيديو والصور والصوت والموسيقى، مع أدوات للمطورين.
 
+- [Strata](https://github.com/Niko1221/Strata) — تطبيق مجاني ومفتوح المصدر لتشغيل نماذج الذكاء الاصطناعي محلياً على Windows وLinux وmacOS، مع دعم واجهات متوافقة مع OpenAI وAnthropic.
+
 ## التشغيل محلياً
 
 يتطلب Node.js 20 أو إصداراً أحدث.
