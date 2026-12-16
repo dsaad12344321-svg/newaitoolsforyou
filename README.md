@@ -29,6 +29,8 @@
 
 - [Strata](https://github.com/Niko1221/Strata) — تطبيق مجاني ومفتوح المصدر لتشغيل نماذج الذكاء الاصطناعي محلياً على Windows وLinux وmacOS، مع دعم واجهات متوافقة مع OpenAI وAnthropic.
 
+- [Sculta](https://github.com/wrong-nebula/sculta) — محرك نمذجة ثلاثية الأبعاد مفتوح المصدر لوكلاء الذكاء الاصطناعي، يوفر CLI وWASM وخادم MCP، ويصدر صيغاً مثل GLB وSTL و3MF وSTEP؛ مرخص GPL-3.0-or-later.
+
 ## التشغيل محلياً
 
 يتطلب Node.js 20 أو إصداراً أحدث.
