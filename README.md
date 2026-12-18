@@ -37,6 +37,13 @@
 
 - [AshnaAI](https://www.ashna.ai/) — مساحة عمل لبناء وكلاء ذكاء اصطناعي متعددين وأتمتة سير العمل، مع تكاملات للتطبيقات وإنشاء المستندات والعروض التقديمية وموافقات بشرية قبل الإجراءات الحساسة.
 
+- **Open-source UI Design Systems (5 libraries):** مجموعة واحدة تضم:
+  - [shadcn/ui](https://ui.shadcn.com/)
+  - [Material UI (MUI)](https://mui.com/material-ui/)
+  - [Chakra UI](https://chakra-ui.com/)
+  - [Radix UI](https://www.radix-ui.com/)
+  - [HeroUI](https://heroui.com/)
+
 ## التشغيل محلياً
 
 يتطلب Node.js 20 أو إصداراً أحدث.
