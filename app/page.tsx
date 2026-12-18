@@ -7,7 +7,7 @@ type Tool = {
   id: number; name: string; englishName: string;
   description: Record<Language, string>;
   category: string; url: string; mark: string; accent: string; sourceUrl?: string; openSource?: boolean;
-  tags: Record<Language, string[]>; featured?: boolean;
+  tags: Record<Language, string[]>; featured?: boolean; resources?: { name: string; url: string }[];
 };
 
 const tools: Tool[] = [
@@ -285,6 +285,24 @@ const tools: Tool[] = [
     },
     category: "productivity", url: "https://www.ashna.ai/", mark: "A", accent: "notion",
     tags: { en: ["AI agents", "Multi-agent orchestration", "Workflow automation", "Multi-model AI", "Voice agents", "Image and video", "Coding agents", "PDF and presentations", "Gmail", "GitHub", "Slack", "Human approval"], ar: ["وكلاء الذكاء الاصطناعي", "تنسيق عدة وكلاء", "أتمتة سير العمل", "نماذج متعددة", "وكلاء صوت", "صور وفيديو", "وكلاء برمجة", "PDF وعروض تقديمية", "Gmail", "GitHub", "Slack", "موافقة بشرية"] }
+  },,
+
+  {
+    id: 28, name: "Open-source UI Design Systems", englishName: "Open-source UI Design Systems — 5 Libraries",
+    description: {
+      en: "A curated collection of five open-source UI component libraries and design-system foundations for building modern web interfaces. Compare component styles, accessibility, customization, framework support, and documentation, then open each project directly. The collection includes shadcn/ui, Material UI, Chakra UI, Radix UI, and HeroUI.",
+      ar: "مجموعة مختارة تضم خمسة أنظمة تصميم ومكتبات مكونات واجهات مفتوحة المصدر لبناء واجهات ويب حديثة. يمكنك مقارنة شكل المكونات وإمكانية الوصول والتخصيص ودعم أطر العمل والوثائق، ثم فتح كل مشروع مباشرة. تضم المجموعة shadcn/ui وMaterial UI وChakra UI وRadix UI وHeroUI."
+    },
+    category: "design", url: "https://ui.shadcn.com/", mark: "UI", accent: "notion",
+    resources: [
+      { name: "shadcn/ui", url: "https://ui.shadcn.com/" },
+      { name: "Material UI (MUI)", url: "https://mui.com/material-ui/" },
+      { name: "Chakra UI", url: "https://chakra-ui.com/" },
+      { name: "Radix UI", url: "https://www.radix-ui.com/" },
+      { name: "HeroUI", url: "https://heroui.com/" }
+    ],
+    openSource: true,
+    tags: { en: ["Open source", "UI components", "Design systems", "React", "Accessibility", "Customization", "Frontend"], ar: ["مفتوح المصدر", "مكونات واجهات", "أنظمة تصميم", "React", "إمكانية الوصول", "التخصيص", "تطوير الواجهات"] }
   },
 ];
 
@@ -433,6 +451,12 @@ export default function Home() {
                   {tool.sourceUrl && <a className="source-link" href={tool.sourceUrl} target="_blank" rel="noopener noreferrer">
                     <span>{language === "en" ? "View source on GitHub" : "عرض الكود على GitHub"}</span><span className="external-arrow">↗</span>
                   </a>}
+                  {tool.resources && <div className="tool-resource-list">
+                    <div className="resource-heading">{language === "en" ? "Explore the five libraries" : "استكشف المكتبات الخمس"}</div>
+                    {tool.resources.map((resource) => <a key={resource.name} href={resource.url} target="_blank" rel="noopener noreferrer">
+                      <span>{resource.name}</span><span className="external-arrow">↗</span>
+                    </a>)}
+                  </div>}
                 </div>
               </article>
             ))}
