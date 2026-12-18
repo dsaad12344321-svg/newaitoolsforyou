@@ -275,6 +275,16 @@ const tools: Tool[] = [
     },
     category: "coding", url: "https://www.freeai.com/", mark: "F", accent: "notion",
     tags: { en: ["AI coding agent", "Free AI models", "GitHub", "Cloud sandbox", "Code generation", "Bug fixing", "Automated tests", "Scheduled tasks", "API", "Desktop app"], ar: ["وكيل برمجة بالذكاء الاصطناعي", "نماذج مجانية", "GitHub", "بيئة سحابية", "توليد الأكواد", "إصلاح الأخطاء", "اختبارات آلية", "مهام مجدولة", "واجهة API", "تطبيق كمبيوتر"] }
+  },,
+
+  {
+    id: 27, name: "AshnaAI", englishName: "AshnaAI — Multi-Agent AI Workspace & Automation",
+    description: {
+      en: "A no-code AI-agent workspace for building voice, image, video, text, and coding agents, then automating work across connected apps. It combines multi-model chat and Ashna-X1 orchestration with connectors such as Gmail, Google Drive, GitHub, Slack, Notion, Sheets, WhatsApp Business, and databases. It can create presentations, documents, PDFs, and research visuals, and supports human approval before sending messages, posting, or making irreversible changes. Free to get started; premium features and model usage may have separate limits or costs.",
+      ar: "مساحة عمل لبناء وكلاء ذكاء اصطناعي دون برمجة، تشمل الصوت والصور والفيديو والنصوص والبرمجة، مع أتمتة المهام عبر التطبيقات المتصلة. تجمع الدردشة متعددة النماذج مع طبقة التنسيق Ashna-X1، وتدعم تكاملات مثل Gmail وGoogle Drive وGitHub وSlack وNotion وSheets وWhatsApp Business وقواعد البيانات. كما تنشئ العروض التقديمية والمستندات وملفات PDF والمرئيات البحثية، وتتيح موافقة بشرية قبل إرسال الرسائل أو النشر أو تنفيذ التغييرات غير القابلة للتراجع. يمكن البدء مجاناً، بينما قد تخضع المزايا المميزة واستخدام النماذج لحدود أو تكاليف منفصلة."
+    },
+    category: "productivity", url: "https://www.ashna.ai/", mark: "A", accent: "notion",
+    tags: { en: ["AI agents", "Multi-agent orchestration", "Workflow automation", "Multi-model AI", "Voice agents", "Image and video", "Coding agents", "PDF and presentations", "Gmail", "GitHub", "Slack", "Human approval"], ar: ["وكلاء الذكاء الاصطناعي", "تنسيق عدة وكلاء", "أتمتة سير العمل", "نماذج متعددة", "وكلاء صوت", "صور وفيديو", "وكلاء برمجة", "PDF وعروض تقديمية", "Gmail", "GitHub", "Slack", "موافقة بشرية"] }
   },
 ];
 
