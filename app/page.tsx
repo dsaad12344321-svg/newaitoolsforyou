@@ -265,6 +265,16 @@ const tools: Tool[] = [
     category: "research", url: "https://ultimatewebscraper.com/", sourceUrl: "https://ultimatewebscraper.com/chrome-extension",
     mark: "U", accent: "notion",
     tags: { en: ["Web scraping", "Data extraction", "No-code", "Chrome extension", "Product research", "Lead generation", "CSV", "Google Sheets", "Pagination", "Free local use"], ar: ["استخراج بيانات المواقع", "جمع البيانات", "بدون برمجة", "إضافة Chrome", "بحث المنتجات", "توليد العملاء المحتملين", "CSV", "Google Sheets", "تصفح الصفحات", "استخدام محلي مجاني"] }
+  },,
+
+  {
+    id: 26, name: "FreeAI", englishName: "FreeAI — Free Coding Agent",
+    description: {
+      en: "A free AI coding agent for building apps, fixing bugs, explaining code and writing tests. It offers access to hundreds of free models, a cloud sandbox for connecting GitHub repositories, running tests and previewing changes, plus projects, scheduled tasks, API tokens, a desktop app and a browser extension. The service says its free-model usage has no daily caps after sign-in; a labeled sponsor ad helps fund the service, and model availability can change.",
+      ar: "وكيل برمجي يعمل بالذكاء الاصطناعي لمساعدتك على بناء التطبيقات وإصلاح الأخطاء وشرح الأكواد وكتابة الاختبارات. يتيح الوصول إلى مئات النماذج المجانية، وبيئة سحابية لربط مستودعات GitHub وتشغيل الاختبارات ومعاينة التعديلات، إلى جانب المشاريع والمهام المجدولة ورموز API وتطبيق للكمبيوتر وإضافة للمتصفح. يذكر الموقع أن استخدام النماذج المجانية لا يفرض حداً يومياً بعد تسجيل الدخول، مع وجود إعلان راعٍ واضح لدعم الخدمة، وقد يتغير توفر النماذج."
+    },
+    category: "coding", url: "https://www.freeai.com/", mark: "F", accent: "notion",
+    tags: { en: ["AI coding agent", "Free AI models", "GitHub", "Cloud sandbox", "Code generation", "Bug fixing", "Automated tests", "Scheduled tasks", "API", "Desktop app"], ar: ["وكيل برمجة بالذكاء الاصطناعي", "نماذج مجانية", "GitHub", "بيئة سحابية", "توليد الأكواد", "إصلاح الأخطاء", "اختبارات آلية", "مهام مجدولة", "واجهة API", "تطبيق كمبيوتر"] }
   },
 ];
 
