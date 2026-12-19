@@ -243,7 +243,7 @@ const tools: Tool[] = [
     category: "coding", url: "https://github.com/Niko1221/Strata", sourceUrl: "https://github.com/Niko1221/Strata",
     openSource: true, mark: "S", accent: "notion",
     tags: { en: ["Local AI", "Open source", "MIT license", "LLM inference", "Self-hosted", "Desktop app", "GPU acceleration", "OpenAI-compatible API", "Anthropic-compatible API", "Coding agents"], ar: ["ذكاء اصطناعي محلي", "مفتوح المصدر", "ترخيص MIT", "تشغيل نماذج اللغة", "استضافة محلية", "تطبيق كمبيوتر", "تسريع GPU", "واجهة متوافقة مع OpenAI", "واجهة متوافقة مع Anthropic", "وكلاء البرمجة"] }
-  },,
+  },
 
   {
     id: 24, name: "Sculta", englishName: "Sculta — AI-Agent 3D Modeling Engine",
@@ -254,7 +254,7 @@ const tools: Tool[] = [
     category: "design", url: "https://github.com/wrong-nebula/sculta", sourceUrl: "https://github.com/wrong-nebula/sculta",
     openSource: true, mark: "S", accent: "notion",
     tags: { en: ["3D modeling", "AI agents", "CAD", "Open source", "Rust", "MCP server", "CLI", "WebAssembly", "3D printing", "GPL-3.0-or-later"], ar: ["نمذجة ثلاثية الأبعاد", "وكلاء الذكاء الاصطناعي", "CAD", "مفتوح المصدر", "Rust", "خادم MCP", "سطر الأوامر", "WebAssembly", "الطباعة ثلاثية الأبعاد", "GPL-3.0-or-later"] }
-  },,
+  },
 
   {
     id: 25, name: "Ultimate Web Scraper", englishName: "Ultimate Web Scraper — No-code Website Data Extractor",
@@ -265,7 +265,7 @@ const tools: Tool[] = [
     category: "research", url: "https://ultimatewebscraper.com/", sourceUrl: "https://ultimatewebscraper.com/chrome-extension",
     mark: "U", accent: "notion",
     tags: { en: ["Web scraping", "Data extraction", "No-code", "Chrome extension", "Product research", "Lead generation", "CSV", "Google Sheets", "Pagination", "Free local use"], ar: ["استخراج بيانات المواقع", "جمع البيانات", "بدون برمجة", "إضافة Chrome", "بحث المنتجات", "توليد العملاء المحتملين", "CSV", "Google Sheets", "تصفح الصفحات", "استخدام محلي مجاني"] }
-  },,
+  },
 
   {
     id: 26, name: "FreeAI", englishName: "FreeAI — Free Coding Agent",
@@ -275,7 +275,7 @@ const tools: Tool[] = [
     },
     category: "coding", url: "https://www.freeai.com/", mark: "F", accent: "notion",
     tags: { en: ["AI coding agent", "Free AI models", "GitHub", "Cloud sandbox", "Code generation", "Bug fixing", "Automated tests", "Scheduled tasks", "API", "Desktop app"], ar: ["وكيل برمجة بالذكاء الاصطناعي", "نماذج مجانية", "GitHub", "بيئة سحابية", "توليد الأكواد", "إصلاح الأخطاء", "اختبارات آلية", "مهام مجدولة", "واجهة API", "تطبيق كمبيوتر"] }
-  },,
+  },
 
   {
     id: 27, name: "AshnaAI", englishName: "AshnaAI — Multi-Agent AI Workspace & Automation",
@@ -285,7 +285,7 @@ const tools: Tool[] = [
     },
     category: "productivity", url: "https://www.ashna.ai/", mark: "A", accent: "notion",
     tags: { en: ["AI agents", "Multi-agent orchestration", "Workflow automation", "Multi-model AI", "Voice agents", "Image and video", "Coding agents", "PDF and presentations", "Gmail", "GitHub", "Slack", "Human approval"], ar: ["وكلاء الذكاء الاصطناعي", "تنسيق عدة وكلاء", "أتمتة سير العمل", "نماذج متعددة", "وكلاء صوت", "صور وفيديو", "وكلاء برمجة", "PDF وعروض تقديمية", "Gmail", "GitHub", "Slack", "موافقة بشرية"] }
-  },,
+  },
 
   {
     id: 28, name: "Open-source UI Design Systems", englishName: "Open-source UI Design Systems — 5 Libraries",
@@ -303,6 +303,16 @@ const tools: Tool[] = [
     ],
     openSource: true,
     tags: { en: ["Open source", "UI components", "Design systems", "React", "Accessibility", "Customization", "Frontend"], ar: ["مفتوح المصدر", "مكونات واجهات", "أنظمة تصميم", "React", "إمكانية الوصول", "التخصيص", "تطوير الواجهات"] }
+  },,
+
+  {
+    id: 29, name: "Juice-1", englishName: "Juice-1 — AI Design Taste Model",
+    description: {
+      en: "An AI design model and playground that turns written briefs into polished website pages, app screens, dashboards, mobile interfaces, and slide designs. It generates a self-contained HTML design with original images, offers multiple design directions, and lets you copy code or explore community examples. Juice can also be called by coding agents such as Claude Code and Codex through its MCP server and plugin, or integrated through its API. Available as a research preview; usage is credit-based, and costs vary by request.",
+      ar: "نموذج ذكاء اصطناعي متخصص في التصميم، يحول وصفك النصي إلى صفحات مواقع وتطبيقات ولوحات تحكم وواجهات موبايل وعروض تقديمية. ينشئ تصميماً مستقلاً بصيغة HTML مع صور أصلية، ويتيح استكشاف اتجاهات تصميم متعددة ونسخ الكود والاستفادة من تصميمات المجتمع. يمكن أيضاً لوكلاء البرمجة مثل Claude Code وCodex استخدامه عبر MCP والإضافة المخصصة، أو دمجه من خلال API. الخدمة متاحة كنسخة تجريبية بحثية وتعتمد على الرصيد، وتختلف التكلفة حسب الطلب."
+    },
+    category: "design", url: "https://tryjuice.ai/", mark: "J", accent: "notion",
+    tags: { en: ["AI design", "Website generation", "UI design", "App screens", "Dashboards", "Slides", "HTML", "MCP", "Coding agents", "API"], ar: ["تصميم بالذكاء الاصطناعي", "إنشاء مواقع", "تصميم واجهات", "شاشات تطبيقات", "لوحات تحكم", "عروض تقديمية", "HTML", "MCP", "وكلاء البرمجة", "API"] }
   },
 ];
 
