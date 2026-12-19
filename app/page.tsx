@@ -303,10 +303,9 @@ const tools: Tool[] = [
     ],
     openSource: true,
     tags: { en: ["Open source", "UI components", "Design systems", "React", "Accessibility", "Customization", "Frontend"], ar: ["مفتوح المصدر", "مكونات واجهات", "أنظمة تصميم", "React", "إمكانية الوصول", "التخصيص", "تطوير الواجهات"] }
-  },,
+  },
 
-  {
-    id: 29, name: "Juice-1", englishName: "Juice-1 — AI Design Taste Model",
+  {\n    id: 29, name: "Juice-1", englishName: "Juice-1 — AI Design Taste Model",
     description: {
       en: "An AI design model and playground that turns written briefs into polished website pages, app screens, dashboards, mobile interfaces, and slide designs. It generates a self-contained HTML design with original images, offers multiple design directions, and lets you copy code or explore community examples. Juice can also be called by coding agents such as Claude Code and Codex through its MCP server and plugin, or integrated through its API. Available as a research preview; usage is credit-based, and costs vary by request.",
       ar: "نموذج ذكاء اصطناعي متخصص في التصميم، يحول وصفك النصي إلى صفحات مواقع وتطبيقات ولوحات تحكم وواجهات موبايل وعروض تقديمية. ينشئ تصميماً مستقلاً بصيغة HTML مع صور أصلية، ويتيح استكشاف اتجاهات تصميم متعددة ونسخ الكود والاستفادة من تصميمات المجتمع. يمكن أيضاً لوكلاء البرمجة مثل Claude Code وCodex استخدامه عبر MCP والإضافة المخصصة، أو دمجه من خلال API. الخدمة متاحة كنسخة تجريبية بحثية وتعتمد على الرصيد، وتختلف التكلفة حسب الطلب."
