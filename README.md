@@ -13,6 +13,8 @@
 
 ## الأدوات المضافة
 
+- [Harness²](https://github.com/google-research/harness2) — إطار بحثي مفتوح المصدر لتحسين أنظمة تشغيل وكلاء الذكاء الاصطناعي بشكل تكراري، عبر اختبار وتطوير التعليمات والذاكرة والأدوات والمهارات والوكلاء الفرعيين؛ يدعم OpenCode وCodex ومرخص Apache-2.0.
+
 - [JellyKit](https://jellykit.dev/) — أكثر من 500 أداة مجانية تعمل محلياً داخل المتصفح.\n- [Potting Bench](https://potting-bench.vercel.app/#/lavender/2) — دليل تفاعلي ثلاثي الأبعاد لزراعة 6 نباتات خطوة بخطوة.\n- [OpenHiggsfield](https://www.openhiggsfield.ai/) — استوديو لتوليد الصور والفيديو باستخدام مفتاح Higgsfield API الخاص بك.\n- [NotebookLM](https://notebook.google.com/)
 - [AI Free Forever](https://aifreeforever.com/)
 - [VoiceStudio](https://voicestudio.sh/)
