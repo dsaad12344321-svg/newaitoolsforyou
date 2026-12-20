@@ -316,6 +316,72 @@ const tools: Tool[] = [
     category: "design", url: "https://tryjuice.ai/", mark: "J", accent: "notion",
     tags: { en: ["AI design", "Website generation", "UI design", "App screens", "Dashboards", "Slides", "HTML", "MCP", "Coding agents", "API"], ar: ["تصميم بالذكاء الاصطناعي", "إنشاء مواقع", "تصميم واجهات", "شاشات تطبيقات", "لوحات تحكم", "عروض تقديمية", "HTML", "MCP", "وكلاء البرمجة", "API"] }
   },
+
+  {
+    id: 30, name: "OpenCode", englishName: "OpenCode — Open-source AI Coding Agent",
+    description: {
+      en: "An open-source coding agent available as a desktop app, terminal interface, mobile app, and SDK. It works with 200+ model providers, including local models, and supports parallel sessions, custom agents, plugins, MCP servers, reusable skills, and permission controls. The agent is free; model-provider usage may have separate costs.",
+      ar: "وكيل برمجي مفتوح المصدر متاح كتطبيق للكمبيوتر وواجهة سطر أوامر وتطبيق للهاتف وSDK. يعمل مع أكثر من 200 مزود للنماذج، بما في ذلك النماذج المحلية، ويدعم تشغيل جلسات متوازية وإنشاء وكلاء مخصصين وإضافات وخوادم MCP ومهارات قابلة لإعادة الاستخدام والتحكم في الصلاحيات. الأداة نفسها مجانية، وقد تترتب تكاليف منفصلة على استخدام مزودي النماذج."
+    },
+    category: "coding", url: "https://opencode.ai/", sourceUrl: "https://github.com/anomalyco/opencode",
+    openSource: true, mark: "⌘", accent: "notion",
+    tags: { en: ["Open source", "AI coding agent", "200+ models", "MCP", "Terminal", "Desktop", "SDK", "MIT license"], ar: ["مفتوح المصدر", "وكيل برمجي", "أكثر من 200 نموذج", "MCP", "سطر الأوامر", "تطبيق كمبيوتر", "SDK", "ترخيص MIT"] }
+  },
+  {
+    id: 31, name: "OpenDesign", englishName: "OpenDesign — Collaborative AI Design Workspace",
+    description: {
+      en: "An open-source, local-first design workspace that connects coding agents such as Claude Code, Codex, Cursor, Gemini CLI, and OpenCode to create editable prototypes, websites, app interfaces, dashboards, presentations, images, and videos. It includes reusable design systems and skills, with team sharing and feedback. Licensed Apache-2.0; model-provider API usage may cost extra.",
+      ar: "مساحة تصميم مفتوحة المصدر تعمل محلياً، وتربط وكلاء البرمجة مثل Claude Code وCodex وCursor وGemini CLI وOpenCode لإنشاء نماذج أولية ومواقع وواجهات تطبيقات ولوحات تحكم وعروض وصور وفيديو قابلة للتعديل. تضم أنظمة تصميم ومهارات قابلة لإعادة الاستخدام، مع مشاركة الأعمال وتلقي الملاحظات من الفريق. مرخصة Apache-2.0، وقد توجد تكلفة لاستخدام واجهات النماذج."
+    },
+    category: "design", url: "https://open-design.ai/", sourceUrl: "https://github.com/nexu-io/open-design",
+    openSource: true, mark: "OD", accent: "notion",
+    tags: { en: ["Open source", "AI design", "Prototyping", "Design systems", "Coding agents", "Local-first", "Apache-2.0"], ar: ["مفتوح المصدر", "تصميم بالذكاء الاصطناعي", "نماذج أولية", "أنظمة تصميم", "وكلاء برمجة", "يعمل محلياً", "Apache-2.0"] }
+  },
+  {
+    id: 32, name: "Nano Banana", englishName: "Nano Banana — AI Image Generator",
+    description: {
+      en: "An independent AI image-generation and editing website offering text-to-image and image-to-image workflows, multiple aspect ratios, and high-resolution exports. It is a third-party service and explicitly states that it is not affiliated with or endorsed by Google; generation uses third-party models and credit or subscription plans.",
+      ar: "موقع مستقل لإنشاء الصور وتعديلها بالذكاء الاصطناعي، يوفر التحويل من النص إلى صورة ومن صورة إلى صورة، مع نسب أبعاد متعددة وإمكانية التصدير بدقة عالية. الخدمة مستقلة وتوضح أنها غير تابعة إلى Google أو معتمدة منها؛ وتعتمد عملية التوليد على نماذج خارجية ونظام أرصدة أو اشتراكات."
+    },
+    category: "design", url: "https://nanobanana.com/", mark: "NB", accent: "forever",
+    tags: { en: ["AI images", "Text to image", "Image editing", "Image to image", "High resolution", "Third-party service"], ar: ["صور بالذكاء الاصطناعي", "تحويل النص إلى صورة", "تعديل الصور", "تحويل صورة إلى صورة", "دقة عالية", "خدمة مستقلة"] }
+  },
+  {
+    id: 33, name: "ViralityAI", englishName: "ViralityAI — Viral Content Research",
+    description: {
+      en: "An AI-powered research tool for creators and social media marketers. Search a niche or keyword to discover breakout posts across Instagram, TikTok, and YouTube, compare engagement using a virality score, and analyze videos before publishing. A free plan and paid tiers are available.",
+      ar: "أداة بحث مدعومة بالذكاء الاصطناعي لصناع المحتوى ومسوقي التواصل الاجتماعي. ابحث عن مجال أو كلمة مفتاحية لاكتشاف المنشورات الرائجة على Instagram وTikTok وYouTube، وقارن التفاعل من خلال مؤشر للانتشار، وحلل الفيديو قبل نشره. تتوفر خطة مجانية وخطط مدفوعة."
+    },
+    category: "seo", url: "https://viralityai.net/", mark: "V", accent: "opencut",
+    tags: { en: ["Viral research", "Social media", "TikTok", "Instagram", "YouTube", "Content strategy", "Video analysis"], ar: ["بحث المحتوى الرائج", "التواصل الاجتماعي", "تيك توك", "إنستغرام", "يوتيوب", "استراتيجية المحتوى", "تحليل الفيديو"] }
+  },
+  {
+    id: 34, name: "Hedra", englishName: "Hedra — AI Character & Video Creation",
+    description: {
+      en: "An AI creative and model platform for generating character-driven videos, talking avatars, lip-sync, and multimodal video. Hedra offers creative tools and developer APIs; available models, generation limits, and pricing depend on the selected product. Its current homepage also highlights AI inference and model infrastructure.",
+      ar: "منصة إبداعية ونماذج ذكاء اصطناعي لإنشاء فيديوهات بالشخصيات والأفاتار الناطق ومزامنة حركة الشفاه والفيديو متعدد الوسائط. توفر Hedra أدوات إبداعية وواجهات API للمطورين؛ وتختلف النماذج وحدود التوليد والأسعار حسب المنتج المختار. تعرض الصفحة الرئيسية الحالية أيضاً خدمات تشغيل النماذج والبنية التحتية للذكاء الاصطناعي."
+    },
+    category: "video", url: "https://www.hedra.com/", mark: "H", accent: "opencut",
+    tags: { en: ["AI video", "Talking avatars", "Lip sync", "Character animation", "Multimodal models", "API"], ar: ["فيديو بالذكاء الاصطناعي", "أفاتار ناطق", "مزامنة الشفاه", "تحريك الشخصيات", "نماذج متعددة الوسائط", "API"] }
+  },
+  {
+    id: 35, name: "Hailuo AI", englishName: "Hailuo AI — AI Video Generator",
+    description: {
+      en: "MiniMax's AI video creation platform for generating cinematic clips from text prompts, animating images, and creating videos with character, motion, and style references. It supports multiple video-generation models; available features, credits, and pricing vary by model and account.",
+      ar: "منصة MiniMax لإنشاء الفيديو بالذكاء الاصطناعي، تتيح توليد لقطات سينمائية من الأوصاف النصية وتحريك الصور وإنشاء فيديوهات باستخدام مراجع للشخصيات والحركة والأسلوب. تدعم عدة نماذج لتوليد الفيديو، وقد تختلف المزايا والأرصدة والأسعار حسب النموذج والحساب."
+    },
+    category: "video", url: "https://hailuoai.video/", mark: "H", accent: "opencut",
+    tags: { en: ["MiniMax", "AI video", "Text to video", "Image to video", "Character animation", "Video generation"], ar: ["MiniMax", "فيديو بالذكاء الاصطناعي", "تحويل النص إلى فيديو", "تحويل الصور إلى فيديو", "تحريك الشخصيات", "توليد الفيديو"] }
+  },
+  {
+    id: 36, name: "Obsidian", englishName: "Obsidian — Markdown Notes & Knowledge Base",
+    description: {
+      en: "A Markdown note-taking app and personal knowledge base that stores notes as local plain-text files. Connect ideas with internal links and graph view, organize information with tags, and extend the app with community plugins. Optional services such as Sync and Publish are available separately.",
+      ar: "تطبيق لتدوين الملاحظات بصيغة Markdown وبناء قاعدة معرفة شخصية، يحفظ الملاحظات كملفات نصية محلية. يمكنك ربط الأفكار باستخدام الروابط الداخلية والعرض البياني، وتنظيم المعلومات بالوسوم، وتوسيع التطبيق عبر إضافات المجتمع. تتوفر خدمات اختيارية مثل Sync وPublish بشكل منفصل."
+    },
+    category: "productivity", url: "https://obsidian.md/", mark: "O", accent: "notion",
+    tags: { en: ["Markdown", "Notes", "Knowledge base", "Local files", "Graph view", "Personal wiki", "Plugins"], ar: ["Markdown", "ملاحظات", "قاعدة معرفة", "ملفات محلية", "عرض بياني", "ويكي شخصي", "إضافات"] }
+  },
 ];
 
 const copy = {
