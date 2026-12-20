@@ -37,12 +37,15 @@
 
 - [AshnaAI](https://www.ashna.ai/) — مساحة عمل لبناء وكلاء ذكاء اصطناعي متعددين وأتمتة سير العمل، مع تكاملات للتطبيقات وإنشاء المستندات والعروض التقديمية وموافقات بشرية قبل الإجراءات الحساسة.
 
-- **Open-source UI Design Systems (5 libraries):** مجموعة واحدة تضم:
+- **UI Design Systems & Component Libraries (8 libraries):** مجموعة واحدة تضم:
   - [shadcn/ui](https://ui.shadcn.com/)
   - [Material UI (MUI)](https://mui.com/material-ui/)
   - [Chakra UI](https://chakra-ui.com/)
   - [Radix UI](https://www.radix-ui.com/)
   - [HeroUI](https://heroui.com/)
+  - [Skiper UI](https://skiper-ui.com/) — مكونات shadcn/ui، بعضها مجاني وبعضها مدفوع.
+  - [Vengeance UI](https://www.vengenceui.com/) — مكتبة مفتوحة المصدر لمكونات React المتحركة.
+  - [Animmaster Lib](https://animmasterlib.dev/) — حزمة مدفوعة تضم مكونات وتأثيرات متحركة.
 
 - [Juice-1](https://tryjuice.ai/) — نموذج تصميم بالذكاء الاصطناعي يحول الأوصاف إلى صفحات مواقع وواجهات تطبيقات ولوحات تحكم وعروض HTML، مع دعم MCP وAPI ووكلاء البرمجة؛ متاح حالياً كنسخة تجريبية بنظام الرصيد.
 
