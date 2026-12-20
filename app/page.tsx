@@ -382,6 +382,17 @@ const tools: Tool[] = [
     category: "productivity", url: "https://obsidian.md/", mark: "O", accent: "notion",
     tags: { en: ["Markdown", "Notes", "Knowledge base", "Local files", "Graph view", "Personal wiki", "Plugins"], ar: ["Markdown", "ملاحظات", "قاعدة معرفة", "ملفات محلية", "عرض بياني", "ويكي شخصي", "إضافات"] }
   },
+
+  {
+    id: 37, name: "Harness²", englishName: "Harness² — Recursive Agent Harnessing Framework",
+    description: {
+      en: "An open-source research framework from Google Research for improving AI agent harnesses without changing model weights. It iteratively proposes, probes, and composes changes to prompts, guardrails, memory, tool guidance, subagents, skills, scripts, and plugins, then carries evidence-backed lessons forward to improve future tasks. Supports parallel and sequential refinement, with OpenCode or Codex executors and JobBench, LAB, and WorkBuddy-Bench evaluations. Apache-2.0 licensed; model-backed runs may incur API costs. Not an officially supported Google product.",
+      ar: "إطار بحثي مفتوح المصدر من Google Research لتحسين بيئة تشغيل وكلاء الذكاء الاصطناعي دون تغيير أوزان النموذج. يقترح تعديلات على التعليمات والضوابط والذاكرة وإرشادات الأدوات والوكلاء الفرعيين والمهارات والبرامج النصية والإضافات، ثم يختبرها ويقارن نتائجها ويعتمد التحسينات المدعومة بالأدلة لتطوير المهام المستقبلية. يدعم التحسين المتوازي والمتسلسل، مع منفذي OpenCode أو Codex واختبارات JobBench وLAB وWorkBuddy-Bench. مرخص Apache-2.0، وقد تتطلب عمليات التشغيل المعتمدة على النماذج تكلفة API. ليس منتجاً مدعوماً رسمياً من Google."
+    },
+    category: "agents", url: "https://github.com/google-research/harness2", sourceUrl: "https://github.com/google-research/harness2",
+    openSource: true, mark: "H²", accent: "notion",
+    tags: { en: ["AI agents", "Agent harness", "Recursive improvement", "Agent orchestration", "Memory", "Subagents", "Skills", "OpenCode", "Codex", "Apache-2.0", "Google Research"], ar: ["وكلاء الذكاء الاصطناعي", "بيئة تشغيل الوكلاء", "تحسين تكراري", "تنسيق الوكلاء", "الذاكرة", "وكلاء فرعيون", "مهارات", "OpenCode", "Codex", "Apache-2.0", "Google Research"] }
+  },
 ];
 
 const copy = {
@@ -396,7 +407,7 @@ const copy = {
     library: "THE TOOL LIBRARY", heading: "Find your next favorite tool",
     subheading: "A growing collection of useful tools to help you get more done.",
     result: "results", all: "All tools", research: "Research & Learning", utilities: "Utilities", seo: "SEO & Marketing", video: "Video & Editing", support: "Customer Support", voice: "Voice & Transcription",
-    directory: "AI Directories", productivity: "Productivity", design: "Design", writing: "Writing", coding: "Developer Tools & Coding",
+    directory: "AI Directories", agents: "AI Agents", productivity: "Productivity", design: "Design", writing: "Writing", coding: "Developer Tools & Coding",
     featured: "Featured", visit: "Visit tool",
     emptyTitle: "No matching tools found", emptyText: "Try another search term or choose a different category.",
     showAll: "Show all tools", bannerTitle: "Less searching. More creating.",
@@ -416,7 +427,7 @@ const copy = {
     library: "مكتبة الأدوات", heading: "اكتشف ما يمكنك إنجازه",
     subheading: "مجموعة من الأدوات المفيدة لتبدأ بها رحلتك.",
     result: "نتيجة", all: "كل الأدوات", research: "البحث والتعلّم", utilities: "أدوات مساعدة", seo: "تحسين محركات البحث", video: "الفيديو والمونتاج", support: "خدمة العملاء", voice: "الصوت والتفريغ",
-    directory: "دليل أدوات", productivity: "الإنتاجية", design: "التصميم", writing: "الكتابة", coding: "البرمجة وأدوات المطورين",
+    directory: "دليل أدوات", agents: "وكلاء الذكاء الاصطناعي", productivity: "الإنتاجية", design: "التصميم", writing: "الكتابة", coding: "البرمجة وأدوات المطورين",
     featured: "مختارة", visit: "زيارة الأداة",
     emptyTitle: "لم نعثر على أدوات مطابقة", emptyText: "جرّب كلمة بحث أخرى أو اختر تصنيفاً مختلفاً.",
     showAll: "عرض كل الأدوات", bannerTitle: "أدوات أكثر. وقت أقل في البحث.",
@@ -427,7 +438,7 @@ const copy = {
   }
 } as const;
 
-const categoryIds = ["all", "research", "utilities", "seo", "video", "support", "voice", "directory", "productivity", "design", "writing", "coding"] as const;
+const categoryIds = ["all", "research", "utilities", "seo", "video", "support", "voice", "directory", "agents", "productivity", "design", "writing", "coding"] as const;
 
 export default function Home() {
   const [language, setLanguage] = useState<Language>("en");
