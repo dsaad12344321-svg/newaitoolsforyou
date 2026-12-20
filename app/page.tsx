@@ -288,10 +288,10 @@ const tools: Tool[] = [
   },
 
   {
-    id: 28, name: "Open-source UI Design Systems", englishName: "Open-source UI Design Systems — 5 Libraries",
+    id: 28, name: "UI Design Systems & Component Libraries", englishName: "UI Design Systems & Component Libraries — 8 Libraries",
     description: {
-      en: "A curated collection of five open-source UI component libraries and design-system foundations for building modern web interfaces. Compare component styles, accessibility, customization, framework support, and documentation, then open each project directly. The collection includes shadcn/ui, Material UI, Chakra UI, Radix UI, and HeroUI.",
-      ar: "مجموعة مختارة تضم خمسة أنظمة تصميم ومكتبات مكونات واجهات مفتوحة المصدر لبناء واجهات ويب حديثة. يمكنك مقارنة شكل المكونات وإمكانية الوصول والتخصيص ودعم أطر العمل والوثائق، ثم فتح كل مشروع مباشرة. تضم المجموعة shadcn/ui وMaterial UI وChakra UI وRadix UI وHeroUI."
+      en: "A curated collection of eight UI design systems and component libraries for modern web interfaces, including foundational React component systems and animation-focused libraries. Compare component styles, accessibility, customization, framework support, motion effects, and licensing, then open each project directly. Some resources mix free and premium components; not every library is fully open source.",
+      ar: "مجموعة مختارة تضم ثمانية أنظمة تصميم ومكتبات مكونات واجهات لبناء مواقع وتطبيقات حديثة، منها أنظمة React أساسية ومكتبات متخصصة في الحركة والتأثيرات. يمكنك مقارنة المكونات وإمكانية الوصول والتخصيص ودعم أطر العمل والتراخيص. بعض المكتبات تجمع بين مكونات مجانية ومدفوعة، وليست جميعها مفتوحة المصدر بالكامل."
     },
     category: "design", url: "https://ui.shadcn.com/", mark: "UI", accent: "notion",
     resources: [
@@ -299,13 +299,16 @@ const tools: Tool[] = [
       { name: "Material UI (MUI)", url: "https://mui.com/material-ui/" },
       { name: "Chakra UI", url: "https://chakra-ui.com/" },
       { name: "Radix UI", url: "https://www.radix-ui.com/" },
-      { name: "HeroUI", url: "https://heroui.com/" }
+      { name: "HeroUI", url: "https://heroui.com/" },
+      { name: "Skiper UI", url: "https://skiper-ui.com/" },
+      { name: "Vengeance UI", url: "https://www.vengenceui.com/" },
+      { name: "Animmaster Lib", url: "https://animmasterlib.dev/" }
     ],
-    openSource: true,
-    tags: { en: ["Open source", "UI components", "Design systems", "React", "Accessibility", "Customization", "Frontend"], ar: ["مفتوح المصدر", "مكونات واجهات", "أنظمة تصميم", "React", "إمكانية الوصول", "التخصيص", "تطوير الواجهات"] }
+    tags: { en: ["UI components", "Design systems", "React", "Animations", "Accessibility", "Customization", "Frontend"], ar: ["مكونات واجهات", "أنظمة تصميم", "React", "حركات وتأثيرات", "إمكانية الوصول", "التخصيص", "تطوير الواجهات"] }
   },
 
-  {\n    id: 29, name: "Juice-1", englishName: "Juice-1 — AI Design Taste Model",
+  {
+    id: 29, name: "Juice-1", englishName: "Juice-1 — AI Design Taste Model",
     description: {
       en: "An AI design model and playground that turns written briefs into polished website pages, app screens, dashboards, mobile interfaces, and slide designs. It generates a self-contained HTML design with original images, offers multiple design directions, and lets you copy code or explore community examples. Juice can also be called by coding agents such as Claude Code and Codex through its MCP server and plugin, or integrated through its API. Available as a research preview; usage is credit-based, and costs vary by request.",
       ar: "نموذج ذكاء اصطناعي متخصص في التصميم، يحول وصفك النصي إلى صفحات مواقع وتطبيقات ولوحات تحكم وواجهات موبايل وعروض تقديمية. ينشئ تصميماً مستقلاً بصيغة HTML مع صور أصلية، ويتيح استكشاف اتجاهات تصميم متعددة ونسخ الكود والاستفادة من تصميمات المجتمع. يمكن أيضاً لوكلاء البرمجة مثل Claude Code وCodex استخدامه عبر MCP والإضافة المخصصة، أو دمجه من خلال API. الخدمة متاحة كنسخة تجريبية بحثية وتعتمد على الرصيد، وتختلف التكلفة حسب الطلب."
