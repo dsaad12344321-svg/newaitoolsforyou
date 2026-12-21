@@ -68,6 +68,8 @@
 
 - [Obsidian](https://obsidian.md/) — تطبيق ملاحظات وقاعدة معرفة شخصية يعتمد على ملفات Markdown محلية، مع روابط داخلية وعرض بياني وإضافات من المجتمع.
 
+- [Reverse API Engineer](https://reverseapi.dev/) — أداة مفتوحة المصدر تحول حركة الشبكة الفعلية للمواقع إلى عملاء API قابلين للتشغيل بعد التقاط وتحليل طلبات المتصفح، وتدعم عدة لغات ووكلاء مثل Claude Code وCodex وCursor وOpenCode. [GitHub](https://github.com/kalil0321/reverse-api-engineer) — MIT.
+
 ## التشغيل محلياً
 
 يتطلب Node.js 20 أو إصداراً أحدث.
