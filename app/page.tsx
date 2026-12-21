@@ -288,10 +288,10 @@ const tools: Tool[] = [
   },
 
   {
-    id: 28, name: "UI Design Systems & Component Libraries", englishName: "UI Design Systems & Component Libraries — 8 Libraries",
+    id: 28, name: "UI Design Systems & Component Libraries", englishName: "UI Design Systems & Visual Tools — 10 Resources",
     description: {
-      en: "A curated collection of eight UI design systems and component libraries for modern web interfaces, including foundational React component systems and animation-focused libraries. Compare component styles, accessibility, customization, framework support, motion effects, and licensing, then open each project directly. Some resources mix free and premium components; not every library is fully open source.",
-      ar: "مجموعة مختارة تضم ثمانية أنظمة تصميم ومكتبات مكونات واجهات لبناء مواقع وتطبيقات حديثة، منها أنظمة React أساسية ومكتبات متخصصة في الحركة والتأثيرات. يمكنك مقارنة المكونات وإمكانية الوصول والتخصيص ودعم أطر العمل والتراخيص. بعض المكتبات تجمع بين مكونات مجانية ومدفوعة، وليست جميعها مفتوحة المصدر بالكامل."
+      en: "A curated collection of ten UI design systems, component libraries, and visual design tools for modern web interfaces. Explore React components, animation-focused libraries, 3D shader gradients, and customizable generative SVG patterns. Compare capabilities, integrations, and licensing; some resources mix free and paid features.",
+      ar: "مجموعة مختارة تضم عشرة أنظمة تصميم ومكتبات مكونات وأدوات تصميم بصري لواجهات الويب الحديثة. استكشف مكونات React ومكتبات الحركة وتدرجات Shader ثلاثية الأبعاد وأنماط SVG توليدية قابلة للتخصيص. قارن الإمكانيات والتكاملات والتراخيص؛ بعض الموارد تجمع بين مزايا مجانية ومدفوعة."
     },
     category: "design", url: "https://ui.shadcn.com/", mark: "UI", accent: "notion",
     resources: [
@@ -302,7 +302,9 @@ const tools: Tool[] = [
       { name: "HeroUI", url: "https://heroui.com/" },
       { name: "Skiper UI", url: "https://skiper-ui.com/" },
       { name: "Vengeance UI", url: "https://www.vengenceui.com/" },
-      { name: "Animmaster Lib", url: "https://animmasterlib.dev/" }
+      { name: "Animmaster Lib", url: "https://animmasterlib.dev/" },
+      { name: "ShaderGradient", url: "https://shadergradient.co/customize?animate=on&axesHelper=on&bgColor1=%23000000&bgColor2=%23000000&brightness=1.1&cAzimuthAngle=180&cDistance=3.9&cPolarAngle=115&cameraZoom=1&color1=%235606ff&color2=%23fe8989&color3=%23000000&destination=onCanvas&embedMode=off&envPreset=city&format=gif&fov=45&frameRate=10&gizmoHelper=hide&grain=off&lightType=3d&pixelDensity=1&positionX=-0.5&positionY=0.1&positionZ=0&range=disabled&rangeEnd=40&rangeStart=0&reflection=0.1&rotationX=0&rotationY=0&rotationZ=235&shader=defaults&type=waterPlane&uAmplitude=0&uDensity=1.1&uFrequency=5.5&uSpeed=0.1&uStrength=2.4&uTime=0.2&wireframe=false" },
+      { name: "Book of Shapes", url: "https://bookofshapes.com/" }
     ],
     tags: { en: ["UI components", "Design systems", "React", "Animations", "Accessibility", "Customization", "Frontend"], ar: ["مكونات واجهات", "أنظمة تصميم", "React", "حركات وتأثيرات", "إمكانية الوصول", "التخصيص", "تطوير الواجهات"] }
   },
