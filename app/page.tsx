@@ -395,6 +395,17 @@ const tools: Tool[] = [
     openSource: true, mark: "H²", accent: "notion",
     tags: { en: ["AI agents", "Agent harness", "Recursive improvement", "Agent orchestration", "Memory", "Subagents", "Skills", "OpenCode", "Codex", "Apache-2.0", "Google Research"], ar: ["وكلاء الذكاء الاصطناعي", "بيئة تشغيل الوكلاء", "تحسين تكراري", "تنسيق الوكلاء", "الذاكرة", "وكلاء فرعيون", "مهارات", "OpenCode", "Codex", "Apache-2.0", "Google Research"] }
   },
+
+  {
+    id: 38, name: "Reverse API Engineer", englishName: "Reverse API Engineer — AI-Powered Website-to-API Client",
+    description: {
+      en: "An open-source CLI and agent skill that turns a website's real browser network traffic into a clean, typed, runnable API client. Give it a site and a goal; it captures requests through a browser (manual or AI-driven), analyzes the HAR/network traffic, and generates clients in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell. Works with Claude Code, Codex, Cursor, and OpenCode. MIT licensed; agent mode requires a configured model/API key, and generated code should be reviewed before use.",
+      ar: "أداة سطر أوامر ومهارة لوكلاء الذكاء الاصطناعي مفتوحة المصدر، تحول حركة الشبكة الفعلية لمتصفح الموقع إلى عميل API منظم ومكتوب الأنواع وقابل للتشغيل. أدخل الموقع والمهمة المطلوبة؛ فتلتقط الأداة الطلبات عبر المتصفح يدوياً أو بواسطة وكيل ذكي، وتحلل حركة الشبكة وملف HAR، ثم تنشئ كوداً بلغات Python وJavaScript وTypeScript وGo وJava وC# وPHP وRuby وC وPowerShell. تعمل مع Claude Code وCodex وCursor وOpenCode. مرخصة MIT؛ ويتطلب وضع الوكيل إعداد نموذج ومفتاح API، وينبغي مراجعة الكود الناتج قبل تشغيله."
+    },
+    category: "coding", url: "https://reverseapi.dev/", sourceUrl: "https://github.com/kalil0321/reverse-api-engineer",
+    openSource: true, mark: "RAE", accent: "notion",
+    tags: { en: ["AI agents", "API reverse engineering", "Typed API client", "Browser automation", "HAR", "Claude Code", "Codex", "Cursor", "OpenCode", "Python", "TypeScript", "MIT"], ar: ["وكلاء الذكاء الاصطناعي", "هندسة عكسية لواجهات API", "عميل API مكتوب الأنواع", "أتمتة المتصفح", "HAR", "Claude Code", "Codex", "Cursor", "OpenCode", "Python", "TypeScript", "MIT"] }
+  },
 ];
 
 const copy = {
