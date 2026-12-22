@@ -13,6 +13,13 @@
 
 ## الأدوات المضافة
 
+## Audio Enhancement Tools
+
+
+- [Adobe Podcast — Enhance Speech](https://podcast.adobe.com/enhance) — أداة لتحسين الصوت المسجل وإزالة ضوضاء الخلفية والصدى وتحسين وضوح الكلام؛ تتوفر خطة مجانية ومزايا إضافية مدفوعة.
+
+- [Auphonic](https://auphonic.com/) — خدمة معالجة صوتية للبودكاست والتسجيلات، تشمل إزالة الضوضاء والصدى وموازنة مستوى الصوت وتحسين الكلام ومعالجة المسارات المتعددة؛ تتضمن ساعتين مجانيتين شهرياً.
+
 - [Harness²](https://github.com/google-research/harness2) — إطار بحثي مفتوح المصدر لتحسين أنظمة تشغيل وكلاء الذكاء الاصطناعي بشكل تكراري، عبر اختبار وتطوير التعليمات والذاكرة والأدوات والمهارات والوكلاء الفرعيين؛ يدعم OpenCode وCodex ومرخص Apache-2.0.
 
 - [JellyKit](https://jellykit.dev/) — أكثر من 500 أداة مجانية تعمل محلياً داخل المتصفح.\n- [Potting Bench](https://potting-bench.vercel.app/#/lavender/2) — دليل تفاعلي ثلاثي الأبعاد لزراعة 6 نباتات خطوة بخطوة.\n- [OpenHiggsfield](https://www.openhiggsfield.ai/) — استوديو لتوليد الصور والفيديو باستخدام مفتاح Higgsfield API الخاص بك.\n- [NotebookLM](https://notebook.google.com/)
