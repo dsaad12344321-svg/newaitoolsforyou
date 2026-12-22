@@ -406,6 +406,25 @@ const tools: Tool[] = [
     openSource: true, mark: "RAE", accent: "notion",
     tags: { en: ["AI agents", "API reverse engineering", "Typed API client", "Browser automation", "HAR", "Claude Code", "Codex", "Cursor", "OpenCode", "Python", "TypeScript", "MIT"], ar: ["وكلاء الذكاء الاصطناعي", "هندسة عكسية لواجهات API", "عميل API مكتوب الأنواع", "أتمتة المتصفح", "HAR", "Claude Code", "Codex", "Cursor", "OpenCode", "Python", "TypeScript", "MIT"] }
   },
+
+  {
+    id: 39, name: "Adobe Podcast Enhance Speech", englishName: "Adobe Podcast — Enhance Speech",
+    description: {
+      en: "A browser-based AI speech enhancement tool that cleans recorded voice by reducing background noise, room echo, hum, clicks, and distracting sounds while improving speech clarity. Upload an audio recording for one-click enhancement; Premium adds controls for enhancement strength, batch uploads, video support, and higher usage limits. A free option is available with account sign-in.",
+      ar: "أداة لتحسين الصوت المسجل بالذكاء الاصطناعي عبر المتصفح؛ تقلل ضوضاء الخلفية وصدى الغرفة والطنين والنقرات والأصوات المشتتة مع تحسين وضوح الكلام. ارفع التسجيل للحصول على تحسين تلقائي بضغطة واحدة؛ وتضيف الخطة المدفوعة التحكم في قوة التحسين والرفع الجماعي ودعم الفيديو وحدود استخدام أكبر. يتوفر استخدام مجاني بعد تسجيل الدخول."
+    },
+    category: "audio", url: "https://podcast.adobe.com/enhance", mark: "A", accent: "notion",
+    tags: { en: ["Audio enhancement", "Speech cleanup", "Noise reduction", "Echo removal", "Voice clarity", "Podcast", "Free tier"], ar: ["تحسين الصوت", "تنقية الكلام", "إزالة الضوضاء", "إزالة الصدى", "وضوح الصوت", "بودكاست", "خطة مجانية"] }
+  },
+  {
+    id: 40, name: "Auphonic", englishName: "Auphonic — AI Audio Post Production",
+    description: {
+      en: "An AI audio post-production service for podcasts, interviews, lectures, audiobooks, and video. It reduces noise and reverb, balances loudness between speakers, music, and speech, applies filtering and speech enhancement, repairs some clipping and codec artifacts, and normalizes output to platform loudness targets. It also supports multitrack mixing, automatic ducking, and removing silence or filler words. Includes 2 hours of free processing per month; paid usage is available.",
+      ar: "خدمة معالجة صوتية بالذكاء الاصطناعي للبودكاست والمقابلات والمحاضرات والكتب الصوتية والفيديو. تقلل الضوضاء والصدى، وتوازن مستوى الصوت بين المتحدثين والموسيقى والكلام، وتطبق الفلاتر وتحسين الكلام، وتعالج بعض حالات تشوه الصوت، وتضبط مستوى الصوت وفق معايير المنصات. تدعم أيضاً مزج عدة مسارات وخفض الموسيقى تلقائياً وإزالة الصمت والكلمات الحشو. تتضمن ساعتين مجانيتين من المعالجة شهرياً مع خطط مدفوعة."
+    },
+    category: "audio", url: "https://auphonic.com/", mark: "Au", accent: "notion",
+    tags: { en: ["Audio enhancement", "AI audio mastering", "Noise reduction", "Reverb reduction", "Loudness normalization", "Podcast", "Multitrack", "Speech cleanup"], ar: ["تحسين الصوت", "معالجة صوتية بالذكاء الاصطناعي", "إزالة الضوضاء", "إزالة الصدى", "موازنة مستوى الصوت", "بودكاست", "مسارات متعددة", "تنقية الكلام"] }
+  },
 ];
 
 const copy = {
@@ -419,8 +438,8 @@ const copy = {
     selected: "curated tools", meta: "Discover. Try. Create.",
     library: "THE TOOL LIBRARY", heading: "Find your next favorite tool",
     subheading: "A growing collection of useful tools to help you get more done.",
-    result: "results", all: "All tools", research: "Research & Learning", utilities: "Utilities", seo: "SEO & Marketing", video: "Video & Editing", support: "Customer Support", voice: "Voice & Transcription",
-    directory: "AI Directories", agents: "AI Agents", productivity: "Productivity", design: "Design", writing: "Writing", coding: "Developer Tools & Coding",
+    result: "results", all: "All tools", research: "Research & Learning", utilities: "Utilities", seo: "SEO & Marketing", video: "Video & Editing", support: "Customer Support", voice: "Voice & Transcription", audio: "Audio Enhancement",
+    directory: "AI Directories", agents: "AI Agents", audio: "Audio Enhancement", productivity: "Productivity", design: "Design", writing: "Writing", coding: "Developer Tools & Coding",
     featured: "Featured", visit: "Visit tool",
     emptyTitle: "No matching tools found", emptyText: "Try another search term or choose a different category.",
     showAll: "Show all tools", bannerTitle: "Less searching. More creating.",
@@ -439,8 +458,8 @@ const copy = {
     selected: "أدوات مختارة", meta: "اكتشف، جرّب، أنجز",
     library: "مكتبة الأدوات", heading: "اكتشف ما يمكنك إنجازه",
     subheading: "مجموعة من الأدوات المفيدة لتبدأ بها رحلتك.",
-    result: "نتيجة", all: "كل الأدوات", research: "البحث والتعلّم", utilities: "أدوات مساعدة", seo: "تحسين محركات البحث", video: "الفيديو والمونتاج", support: "خدمة العملاء", voice: "الصوت والتفريغ",
-    directory: "دليل أدوات", agents: "وكلاء الذكاء الاصطناعي", productivity: "الإنتاجية", design: "التصميم", writing: "الكتابة", coding: "البرمجة وأدوات المطورين",
+    result: "نتيجة", all: "كل الأدوات", research: "البحث والتعلّم", utilities: "أدوات مساعدة", seo: "تحسين محركات البحث", video: "الفيديو والمونتاج", support: "خدمة العملاء", voice: "الصوت والتفريغ", audio: "تحسين الصوت",
+    directory: "دليل أدوات", agents: "وكلاء الذكاء الاصطناعي", audio: "تحسين الصوت", productivity: "الإنتاجية", design: "التصميم", writing: "الكتابة", coding: "البرمجة وأدوات المطورين",
     featured: "مختارة", visit: "زيارة الأداة",
     emptyTitle: "لم نعثر على أدوات مطابقة", emptyText: "جرّب كلمة بحث أخرى أو اختر تصنيفاً مختلفاً.",
     showAll: "عرض كل الأدوات", bannerTitle: "أدوات أكثر. وقت أقل في البحث.",
@@ -451,7 +470,7 @@ const copy = {
   }
 } as const;
 
-const categoryIds = ["all", "research", "utilities", "seo", "video", "support", "voice", "directory", "agents", "productivity", "design", "writing", "coding"] as const;
+const categoryIds = ["all", "research", "utilities", "seo", "video", "support", "voice", "directory", "agents", "audio", "productivity", "design", "writing", "coding"] as const;
 
 export default function Home() {
   const [language, setLanguage] = useState<Language>("en");
