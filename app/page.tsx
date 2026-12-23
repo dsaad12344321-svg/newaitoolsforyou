@@ -425,6 +425,16 @@ const tools: Tool[] = [
     category: "audio", url: "https://auphonic.com/", mark: "Au", accent: "notion",
     tags: { en: ["Audio enhancement", "AI audio mastering", "Noise reduction", "Reverb reduction", "Loudness normalization", "Podcast", "Multitrack", "Speech cleanup"], ar: ["تحسين الصوت", "معالجة صوتية بالذكاء الاصطناعي", "إزالة الضوضاء", "إزالة الصدى", "موازنة مستوى الصوت", "بودكاست", "مسارات متعددة", "تنقية الكلام"] }
   },
+
+  {
+    id: 41, name: "Prompt Motion", englishName: "Prompt Motion — AI Motion Graphics Prompt Library",
+    description: {
+      en: "A free, curated library of AI-assisted motion graphics videos paired with the prompts or reusable skills that created them. Browse product launch films, UI animations, explainers, animated charts, typography, and showreels; inspect creator credits, copy prompts, and customize briefs for your own concept, colors, and format. It is an inspiration and prompt-reference library, not a one-click video generator. Prompts and videos remain the creators' work; check each entry's attribution and usage rights before reuse.",
+      ar: "مكتبة مجانية ومنتقاة لفيديوهات موشن جرافيك منشأة بمساعدة الذكاء الاصطناعي، تعرض بجانب كل فيديو الأوامر النصية أو المهارات القابلة لإعادة الاستخدام التي أنتجته. استكشف فيديوهات إطلاق المنتجات وحركات واجهات المستخدم والشروحات والرسوم البيانية المتحركة والطباعة الحركية وعروض الأعمال، مع إمكانية الاطلاع على أسماء المبدعين ونسخ الأوامر وتخصيصها لفكرتك وألوانك ومقاس الفيديو. هي مكتبة للإلهام ومراجع الأوامر وليست مولداً للفيديو بضغطة واحدة. تعود الفيديوهات والأوامر لأصحابها؛ راجع نسب العمل وحقوق الاستخدام قبل إعادة النشر."
+    },
+    category: "design", url: "https://prompt-motion.com/", mark: "PM", accent: "notion",
+    tags: { en: ["Motion design", "AI prompts", "Motion graphics", "UI animation", "Product videos", "Typography", "Remotion", "Claude", "Inspiration"], ar: ["تصميم الحركة", "أوامر الذكاء الاصطناعي", "موشن جرافيك", "تحريك الواجهات", "فيديوهات المنتجات", "الطباعة الحركية", "Remotion", "Claude", "إلهام"] }
+  },
 ];
 
 const copy = {
