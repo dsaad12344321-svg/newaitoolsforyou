@@ -436,6 +436,17 @@ const tools: Tool[] = [
     category: "design", url: "https://prompt-motion.com/", mark: "PM", accent: "notion",
     tags: { en: ["Motion design", "AI prompts", "Motion graphics", "UI animation", "Product videos", "Typography", "Remotion", "Claude", "Inspiration"], ar: ["تصميم الحركة", "أوامر الذكاء الاصطناعي", "موشن جرافيك", "تحريك الواجهات", "فيديوهات المنتجات", "الطباعة الحركية", "Remotion", "Claude", "إلهام"] }
   },
+
+  {
+    id: 42, name: "FluidVoice", englishName: "FluidVoice — Private On-Device AI Dictation",
+    description: {
+      en: "A free, open-source, privacy-first voice dictation and meeting transcription app. Speech recognition runs locally on your device and works offline after model downloads; it types directly into the app you are using. Features include local text cleanup, custom dictionaries, audio-file transcription, speaker-labeled meeting transcripts, searchable history, and voice commands. macOS is the primary open-source release under GPLv3; Windows is in beta, iOS is in beta, Linux is early beta, and Android is in progress. Features and model availability vary by platform. Optional cloud AI providers may receive content when selected.",
+      ar: "تطبيق مجاني ومفتوح المصدر للإملاء الصوتي وتحويل الاجتماعات إلى نص، مع التركيز على الخصوصية. يعمل التعرف على الكلام محلياً على جهازك دون الحاجة للإنترنت بعد تنزيل النماذج، ويكتب النص مباشرة داخل التطبيق الذي تستخدمه. يشمل تنظيف النص محلياً، وقاموساً مخصصاً، وتفريغ الملفات الصوتية، وتفريغ الاجتماعات مع تمييز المتحدثين، وسجلّاً قابلاً للبحث، وأوامر صوتية. إصدار macOS هو الإصدار الأساسي مفتوح المصدر بترخيص GPLv3؛ Windows في النسخة التجريبية وiOS تجريبي وLinux في مرحلة مبكرة، بينما Android قيد التطوير. تختلف المزايا والنماذج حسب المنصة، وقد تُرسل البيانات إلى مزود سحابي إذا اخترت استخدامه."
+    },
+    category: "voice", url: "https://fluidvoice.com/", sourceUrl: "https://github.com/altic-dev/FluidVoice",
+    openSource: true, mark: "FV", accent: "notion",
+    tags: { en: ["Voice dictation", "Speech to text", "AI transcription", "Offline", "On-device AI", "Meeting transcription", "Audio cleanup", "Privacy", "macOS", "Windows", "GPLv3"], ar: ["الإملاء الصوتي", "تحويل الكلام إلى نص", "تفريغ بالذكاء الاصطناعي", "بدون إنترنت", "ذكاء اصطناعي محلي", "تفريغ الاجتماعات", "تنقية النص", "الخصوصية", "macOS", "Windows", "GPLv3"] }
+  },
 ];
 
 const copy = {
